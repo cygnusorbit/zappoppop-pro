@@ -65,7 +65,7 @@ class ZapPopPop_Pro_Plugin {
         self::$core_ok = true;
 
         foreach (array('class-pro-gate.php', 'class-pro-settings.php', 'ab/class-admin-ab-query.php', 'ab/class-front-ab.php',
-                       'ab/class-ajax-campaigns.php', 'ab/class-pro-ab.php', 'stats/class-admin-stats.php', 'stats/class-pro-stats.php', 'elements/class-pro-elements.php', 'modules/class-pro-modules.php', 'modules/class-pro-integrations.php', 'modules/class-pro-pipeline.php', 'class-pro-extensions.php', 'class-pro-protection.php') as $file) {
+                       'ab/class-ajax-campaigns.php', 'ab/class-pro-ab.php', 'stats/class-admin-stats.php', 'stats/class-pro-stats.php', 'elements/class-pro-elements.php', 'modules/class-pro-modules.php', 'modules/class-pro-integrations.php', 'modules/class-pro-pipeline.php', 'class-pro-extensions.php', 'class-pro-protection.php', 'ai/class-pro-ai.php') as $file) { /* ZPP_PRO_AI */
             require_once ZAPPOPPOP_PRO_PATH . 'includes/' . $file;
         }
         ZapPopPop_Pro_Settings::hooks();
@@ -73,6 +73,7 @@ class ZapPopPop_Pro_Plugin {
         ZapPopPop_Pro_Stats::boot();
         ZapPopPop_Pro_Elements::boot();
         ZapPopPop_Pro_Modules::boot();
+        ZapPopPop_Pro_Ai::boot(); /* ZPP_PRO_AI_BOOT */
         if (did_action('before_woocommerce_init')) {
             self::declare_woo_compat();
         } else {

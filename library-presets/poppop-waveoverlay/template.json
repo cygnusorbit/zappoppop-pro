@@ -4,7 +4,7 @@
         "description": "",
         "category": "custom",
         "image": "images/ZapPopPop-WaveAni.png",
-        "download": false,
+        "download": true,
         "assets": [
             "images/ZapPopPop_HoldingCard.png",
             "images/ZapPopPop-WaveAni.png"

@@ -11,3 +11,12 @@
 <?php if (ZapPopPop_Pro_Elements::available('rating')) : ?>
 <button type="button" class="zappoppop-ribbon-btn zappoppop-ribbon-tool zappoppop-draggable-tool" data-type="rating" title="<?php esc_attr_e('25. Rating (rating)', 'zappoppop-pro'); ?>"><span class="dashicons dashicons-star-half"></span><span class="btn-label"><?php esc_html_e('Rating', 'zappoppop-pro'); ?></span></button>
 <?php endif; ?>
+<?php /* ZPP_PRO_GAMIFY_RIBBON */ if (ZapPopPop_Pro_Elements::available('wheel')) : ?>
+<button type="button" class="zappoppop-ribbon-btn zappoppop-ribbon-tool zappoppop-draggable-tool" data-type="wheel" title="<?php esc_attr_e('27. Spin Wheel (wheel)', 'zappoppop-pro'); ?>"><span class="dashicons dashicons-image-rotate"></span><span class="btn-label"><?php esc_html_e('Wheel', 'zappoppop-pro'); ?></span></button>
+<?php endif; ?>
+<?php if (ZapPopPop_Pro_Elements::available('scratch')) : ?>
+<button type="button" class="zappoppop-ribbon-btn zappoppop-ribbon-tool zappoppop-draggable-tool" data-type="scratch" title="<?php esc_attr_e('28. Scratch Card (scratch)', 'zappoppop-pro'); ?>"><span class="dashicons dashicons-tickets-alt"></span><span class="btn-label"><?php esc_html_e('Scratch', 'zappoppop-pro'); ?></span></button>
+<?php endif; ?>
+<?php if (ZapPopPop_Pro_Elements::available('countdown')) : ?>
+<button type="button" class="zappoppop-ribbon-btn zappoppop-ribbon-tool zappoppop-draggable-tool" data-type="countdown" title="<?php esc_attr_e('29. Countdown Timer (countdown)', 'zappoppop-pro'); ?>"><span class="dashicons dashicons-clock"></span><span class="btn-label"><?php esc_html_e('Timer', 'zappoppop-pro'); ?></span></button>
+<?php endif; ?>

@@ -699,3 +699,171 @@
     $(function(){sched();});
 })(window,jQuery);
 /* === ZAPPOPPOP_PROGRESS_MODE_END === */
+
+/* === ZPP_PRO_GAMIFY_BUILDER_START: Spin Wheel, Scratch Card, Countdown (stage preview, Inspector hydrate, live binding) === */
+(function (window, $) {
+    'use strict';
+    var Ext = window.ZapPopPopElementExt;
+    if (!Ext) { return; }
+    var esc = function (t) { return $('<div>').text(t == null ? '' : String(t)).html(); };
+    var hex = function (v, d) { return (typeof v === 'string' && /^#[0-9a-fA-F]{3,8}$/.test(v)) ? v : d; };
+    var flag = function (v, d) { return (v === undefined || v === null || v === '') ? d : (v === true || v === 1 || v === '1' || v === 'true'); };
+    var PALETTE = ['#f43f5e', '#f59e0b', '#10b981', '#3b82f6', '#8b5cf6', '#ec4899', '#14b8a6', '#eab308'];
+
+    /* [input id, model prop, kind, default]; kind: t text, i int, c colour, f toggle, s select */
+    var FIELDS = {
+        wheel: [
+            ['prop-wheel-slices', 'slices', 't', '10% OFF, FREE SHIPPING, 25% OFF, TRY AGAIN, 5% OFF, JACKPOT'],
+            ['prop-wheel-colors', 'wheelColors', 't', ''],
+            ['prop-wheel-btn-text', 'btnText', 't', 'SPIN'],
+            ['prop-wheel-duration', 'wheelDuration', 'i', 4],
+            ['prop-wheel-win-msg', 'winMsg', 't', 'Congratulations! You won {prize}!'],
+            ['prop-wheel-text-color', 'wheelTextColor', 'c', '#ffffff'],
+            ['prop-wheel-pointer-color', 'wheelPointerColor', 'c', '#111827'],
+            ['prop-wheel-btn-bg', 'wheelBtnBg', 'c', '#ffffff'],
+            ['prop-wheel-btn-color', 'wheelBtnColor', 'c', '#111827'],
+            ['prop-wheel-once', 'wheelOnce', 'f', true]
+        ],
+        scratch: [
+            ['prop-scratch-prize', 'prizeText', 't', 'YOU WON 25% OFF! CODE: WIN25'],
+            ['prop-scratch-hint', 'scratchHint', 't', 'SCRATCH HERE'],
+            ['prop-scratch-foil', 'foilColor', 'c', '#b4a26a'],
+            ['prop-scratch-prize-color', 'scratchPrizeColor', 'c', '#3a2407'],
+            ['prop-scratch-pct', 'revealPct', 'i', 45],
+            ['prop-scratch-brush', 'scratchBrush', 'i', 16],
+            ['prop-scratch-auto', 'scratchAutoReveal', 'f', true]
+        ],
+        countdown: [
+            ['prop-countdown-seconds', 'countdownSeconds', 'i', 900],
+            ['prop-countdown-format', 'countdownFormat', 's', 'msf'],
+            ['prop-countdown-label', 'countdownLabel', 't', ''],
+            ['prop-countdown-expire', 'expireAction', 's', 'none'],
+            ['prop-countdown-redirect', 'redirectUrl', 't', ''],
+            ['prop-countdown-expired-text', 'countdownExpiredText', 't', 'Offer ended'],
+            ['prop-countdown-icon', 'countdownIcon', 'f', true],
+            ['prop-countdown-persist', 'countdownPersist', 'f', false]
+        ]
+    };
+
+    var parseSlices = function (raw) {
+        var out = String(raw || '').split(/[\r\n,]+/).map(function (x) { return $.trim(String(x).split('|')[0]); }).filter(Boolean);
+        return out.slice(0, 12);
+    };
+    var fmt = function (sec, f) {
+        sec = Math.max(0, parseInt(sec, 10) || 0);
+        var p = function (n) { return (n < 10 ? '0' : '') + n; };
+        if (f === 'msf' || f === undefined || f === '') { return p(Math.floor(sec / 60)) + ':' + p(sec % 60) + ':00'; }
+        if (f === 'dhms') { return Math.floor(sec / 86400) + 'd ' + p(Math.floor(sec % 86400 / 3600)) + ':' + p(Math.floor(sec % 3600 / 60)) + ':' + p(sec % 60); }
+        if (f === 'hms') { return p(Math.floor(sec / 3600)) + ':' + p(Math.floor(sec % 3600 / 60)) + ':' + p(sec % 60); }
+        return p(Math.floor(sec / 60)) + ':' + p(sec % 60);
+    };
+
+    /* ZPP_WHEEL_CANVAS_PARITY: the stage uses the same markup and the same canvas drawing as the
+       front end (assets/js/front/gamify.js drawWheel), so Edit mode and the live popup match. Keep both in sync. */
+    var wheelSlices = function (raw) {
+        var out = parseSlices(raw);
+        return out.length < 2 ? parseSlices('10% OFF, FREE SHIPPING, 25% OFF, TRY AGAIN') : out;
+    };
+    var wheelSize = function (el) {
+        var w = parseFloat(el.width) || 280, h = parseFloat(el.height) || 280;
+        return Math.max(80, Math.min(Math.round(w), Math.round(h)));
+    };
+    var drawWheelStage = function (canvas) {
+        var ctx = canvas.getContext && canvas.getContext('2d'); if (!ctx) { return; }
+        var slices = wheelSlices(canvas.getAttribute('data-slices'));
+        var custom = String(canvas.getAttribute('data-colors') || '').split(',').map(function (c) { return $.trim(c); }).filter(function (c) { return /^#[0-9a-fA-F]{3,8}$/.test(c); });
+        var cols = custom.length ? custom : PALETTE, txt = canvas.getAttribute('data-text') || '#ffffff';
+        var size = canvas.width || 180, r = size / 2, arc = (2 * Math.PI) / slices.length, i;
+        ctx.clearRect(0, 0, size, size);
+        for (i = 0; i < slices.length; i++) {
+            var a0 = i * arc - Math.PI / 2;
+            ctx.beginPath(); ctx.moveTo(r, r); ctx.arc(r, r, r - 2, a0, a0 + arc); ctx.closePath();
+            ctx.fillStyle = cols[i % cols.length]; ctx.fill();
+            ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 2; ctx.stroke();
+            ctx.save(); ctx.translate(r, r); ctx.rotate(a0 + arc / 2);
+            ctx.textAlign = 'right'; ctx.fillStyle = txt;
+            ctx.font = '800 ' + Math.max(9, Math.round(size * 0.05)) + 'px Montserrat, Arial, sans-serif';
+            ctx.fillText(slices[i].substring(0, 14), r - 12, 4); ctx.restore();
+        }
+    };
+    Ext.register('wheel', {
+        mediaStage: function (el) {
+            var size = wheelSize(el);
+            var cust = String(el.wheelColors || '').split(/[\s,]+/).filter(function (c) { return /^#[0-9a-fA-F]{3,8}$/.test(c); });
+            /* ZPP_WHEEL_IMG_STAGE: drawn offscreen with the front-end routine, shown as an image (the media stage has no post-render hook) */
+            var cv = document.createElement('canvas'), shot = '';
+            cv.width = size; cv.height = size;
+            cv.setAttribute('data-slices', String(el.slices || FIELDS.wheel[0][3]));
+            cv.setAttribute('data-colors', cust.join(','));
+            cv.setAttribute('data-text', hex(el.wheelTextColor, '#ffffff'));
+            try { drawWheelStage(cv); shot = cv.toDataURL('image/png'); } catch (e) { shot = ''; }
+            return '<div style="position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:visible;pointer-events:none;">' +
+                '<img alt="" src="' + shot + '" style="width:' + size + 'px;height:' + size + 'px;max-width:100%;max-height:100%;border-radius:50%;display:block;box-shadow:0 6px 16px rgba(0,0,0,.15);" />' +
+                '<div style="position:absolute;top:-2px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-top:15px solid ' + hex(el.wheelPointerColor, '#111827') + ';z-index:3;"></div>' +
+                '<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38%;height:38%;border-radius:50%;background:' + hex(el.wheelBtnBg, '#ffffff') + ';box-shadow:0 2px 8px rgba(0,0,0,.3);font-weight:800;font-size:12px;color:' + hex(el.wheelBtnColor, '#111827') + ';line-height:1.1;padding:4px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;">' + esc(el.btnText || 'SPIN') + '</div></div>';
+        },
+        stageDone: function ($node) {
+            $node.find('canvas.zappoppop-wheel-canvas').each(function () { drawWheelStage(this); });
+        }
+    });
+    Ext.register('scratch', {
+        mediaStage: function (el) {
+            return '<div style="position:relative;width:100%;height:100%;overflow:hidden;border-radius:inherit;pointer-events:none;">' +
+                '<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;font-weight:800;font-size:' + (parseInt(el.fontSize, 10) || 14) + 'px;color:' + hex(el.scratchPrizeColor, '#3a2407') + ';">' + esc(el.prizeText || 'YOU WON 25% OFF!') + '</div>' +
+                '<div style="position:absolute;top:0;left:0;bottom:0;width:62%;background:' + hex(el.foilColor, '#b4a26a') + ';display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.9);font-weight:800;font-size:11px;">' + esc(el.scratchHint || 'SCRATCH HERE') + '</div></div>';
+        }
+    });
+    Ext.register('countdown', {
+        mediaStage: function (el) {
+            var sec = parseInt(el.countdownSeconds, 10); if (isNaN(sec)) { sec = 900; }
+            return '<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;gap:6px;font-family:monospace;font-weight:800;font-size:' + (parseInt(el.fontSize, 10) || 22) + 'px;pointer-events:none;">' +
+                (flag(el.countdownIcon, true) ? '<span>&#9201;</span>' : '') +
+                (el.countdownLabel ? '<span>' + esc(el.countdownLabel) + '</span>' : '') +
+                '<span>' + fmt(sec, el.countdownFormat) + '</span></div>';
+        }
+    });
+
+    var syncRows = function (type, vals) {
+        if (type !== 'countdown') { return; }
+        var a = vals && vals.expireAction !== undefined ? vals.expireAction : $('#prop-countdown-expire').val();
+        $('#prop-countdown-redirect-wrap').toggle(a === 'redirect');
+        $('#prop-countdown-text-wrap').toggle(a === 'text');
+    };
+
+    /* Inspector fields <- model (factory fallback for anything not set yet) */
+    var hydrate = function (el, type) {
+        var list = FIELDS[type];
+        if (!list) { return; }
+        list.forEach(function (f) {
+            var $i = $('#' + f[0]), v = el[f[1]];
+            if (!$i.length) { return; }
+            if (f[2] === 'f') { $i.prop('checked', flag(v, f[3])); }
+            else { $i.val((v === undefined || v === null || v === '') && f[3] !== '' ? f[3] : (v === undefined || v === null ? '' : v)); }
+        });
+        syncRows(type, el);
+    };
+    ['wheel', 'scratch', 'countdown'].forEach(function (t) {
+        Ext.register(t, {
+            hydrate: function (el, type) { hydrate(el, type); },
+            syncRows: function (el) { if (String(el.type || '').toLowerCase() === t) { syncRows(t, el); } },
+            spawn: function (newEl) {
+                var list = FIELDS[t];
+                list.forEach(function (f) { if (newEl[f[1]] === undefined) { newEl[f[1]] = f[3]; } });
+            }
+        });
+    });
+
+    /* Inspector -> model (live), then repaint the stage */
+    $(document).off('input.zppGam change.zppGam').on('input.zppGam change.zppGam', '#panel-elem-wheel .zappoppop-gp-bind, #panel-elem-scratch .zappoppop-gp-bind, #panel-elem-countdown .zappoppop-gp-bind', function () {
+        var Reg = window.ZapPopPopElementsRegistry || {};
+        var el = (typeof Reg.resolveElement === 'function') ? Reg.resolveElement() : null;
+        var $i = $(this), prop = $i.data('prop');
+        if (!el || !prop) { return; }
+        if ($i.is(':checkbox')) { el[prop] = $i.is(':checked'); }
+        else if ($i.attr('data-zpp-int') === '1') { var n = parseInt($i.val(), 10); el[prop] = isNaN(n) ? 0 : n; }
+        else { el[prop] = $i.val(); }
+        syncRows(String(el.type || '').toLowerCase(), el);
+        if (window.ZapPopPopBuilderCanvas && typeof window.ZapPopPopBuilderCanvas.renderCanvas === 'function') { window.ZapPopPopBuilderCanvas.renderCanvas(); }
+    });
+})(window, jQuery);
+/* === ZPP_PRO_GAMIFY_BUILDER_END === */

@@ -3,7 +3,7 @@
         "title": "Video Popup",
         "description": "",
         "category": "custom",
-        "download": false,
+        "download": true,
         "image": "images/Screenshot-2026-11-08-at-20.25.17.png",
         "assets": [
             "images/Screenshot-2026-11-08-at-20.25.17.png"

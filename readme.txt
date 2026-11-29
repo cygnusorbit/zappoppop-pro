@@ -5,7 +5,7 @@ Tags: popup, modal, popup builder, optin, lead generation
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.15
+Stable tag: 1.0.004
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -53,6 +53,7 @@ ZapPopPop Pro communicates with external services only when the site administrat
 * **Twilio** - used only when SMS alerts are enabled. Sends alert text and configured numbers to https://api.twilio.com. Terms: https://www.twilio.com/legal/tos - Privacy: https://www.twilio.com/legal/privacy
 * **YouTube / Vimeo** - used only when a video element is placed in a popup. YouTube: https://policies.google.com/privacy - Vimeo: https://vimeo.com/privacy
 * **Webhooks** - used only when a webhook URL is configured. Sends the submission payload to that destination URL.
+* **AI provider (Generate with AI)** - used only when an administrator clicks Generate draft popup, Apply changes or Try another design, with the AI platform and API key that administrator saved on the AI & MCP page. Sends the administrator's written description, the chosen size and, for changes, the current popup design as JSON to the chosen provider, and nothing from site visitors. OpenAI (https://api.openai.com): Terms https://openai.com/policies/terms-of-use - Privacy https://openai.com/policies/privacy-policy. Anthropic (https://api.anthropic.com): Terms https://www.anthropic.com/legal/commercial-terms - Privacy https://www.anthropic.com/legal/privacy. Google Gemini (https://generativelanguage.googleapis.com): Terms https://ai.google.dev/gemini-api/terms - Privacy https://policies.google.com/privacy. A custom OpenAI-compatible or local model sends the same data to the address the administrator entered.
 
 == Third-party libraries ==
 
@@ -100,5 +101,5 @@ ZapPopPop Pro communicates with external services only when the site administrat
 * New: Wave Overlay library preset.
 * Tweak: Module icons added.
 
-= 1.0.15 =
+= 1.0.004 =
 * Initial release of ZapPopPop Pro, the companion add-on for ZapPopPop.

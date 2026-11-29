@@ -1,0 +1,51 @@
+/* ZapPopPop Pro: builder "Generate with AI" button + modal. Colours follow the Global Theme variables (fallbacks = default look). */
+.zpp-aib-backdrop{position:fixed;top:0;right:0;bottom:0;left:0;z-index:1000000;display:none;align-items:center;justify-content:center;box-sizing:border-box;padding:16px;background:var(--zpp-c-modal-backdrop,rgba(15,23,42,.7));-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.zpp-aib-dlg{width:680px;max-width:100%;max-height:94vh;display:flex;flex-direction:column;overflow:hidden;border-radius:var(--zpp-r-card,12px);background:var(--zpp-c-modal-bg,#fff);color:var(--zpp-c-text,#1e293b);box-shadow:var(--zpp-shadow-modal,0 25px 50px -12px rgba(0,0,0,.55));font-family:var(--zpp-font-base,inherit)}
+.zpp-aib-hd{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;background:var(--zpp-c-modal-head-bg,#0f172a)}
+.zpp-aib-hd h3{margin:0;color:var(--zpp-c-modal-head-text,#fff);font-family:var(--zpp-font-heading,inherit);font-size:var(--zpp-fs-modal-title,14px);font-weight:var(--zpp-fw-heading,600)} /* ZPP_AIB_THEME */
+.zpp-aib-hd .zpp-pro-bullet{display:inline-block;vertical-align:middle;margin-left:6px;padding:2px 7px;border-radius:999px;background:#ff5722;color:#fff;font-size:10px;font-weight:700;letter-spacing:.4px}
+.zpp-aib-x{background:transparent !important;border:0 !important;box-shadow:none !important;color:var(--zpp-c-modal-close,#e2e8f0) !important;font-size:22px;line-height:1;padding:0 2px;cursor:pointer}
+.zpp-aib-bd{flex:1;overflow:auto;padding:18px 22px}
+.zpp-aib-note{margin:0 0 12px;color:var(--zpp-c-muted,#64748b);font-size:12px;line-height:1.5}
+.zpp-aib-l{display:block;margin:0 0 6px;color:var(--zpp-c-heading,#334155);font-size:var(--zpp-fs-label,11px);font-weight:var(--zpp-fw-label,700);letter-spacing:var(--zpp-ls-label,.4px);text-transform:var(--zpp-tt-label,uppercase)}
+.zpp-aib-in{display:block;width:100%;box-sizing:border-box;margin:0;padding:8px 12px;border:var(--zpp-bw,1px) solid var(--zpp-c-input-border,#8c8f94);border-radius:var(--zpp-r-input,3px);background:var(--zpp-c-input-bg,#fff);color:var(--zpp-c-input-text,#1e293b);font-family:var(--zpp-font-base,inherit);font-size:var(--zpp-fs-input,12px);line-height:1.4;box-shadow:none}
+.zpp-aib-in:focus{outline:none;border-color:var(--zpp-c-input-focus,#c1272d);box-shadow:none}
+.zpp-aib-in.zpp-aib-sel{display:inline-block;width:auto;min-width:150px;height:var(--zpp-h-input,32px);min-height:var(--zpp-h-input,32px);padding:0 10px}
+.zpp-aib-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0 0}
+.zpp-aib-row .zpp-aib-l{margin:0}
+.zpp-aib-btn-b{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;height:var(--zpp-h-button,34px);min-height:var(--zpp-h-button,34px);padding:0 16px;border-radius:var(--zpp-r-button,3px);font-family:var(--zpp-font-base,inherit);font-size:var(--zpp-fs-button,13px);font-weight:var(--zpp-fw-button,600);line-height:1;text-align:center;cursor:pointer;-webkit-appearance:none;appearance:none;margin:0}
+.zpp-aib-btn-b[disabled]{opacity:.5;cursor:not-allowed}
+.zpp-aib-blue{background:var(--zpp-c-primary,#c1272d) !important;border:var(--zpp-bw,1px) solid var(--zpp-c-primary,#c1272d) !important;color:var(--zpp-c-primary-text,#fff) !important}
+.zpp-aib-blue:hover:not([disabled]){background:var(--zpp-c-primary-hover,#a51f25) !important;border-color:var(--zpp-c-primary-hover,#a51f25) !important}
+.zpp-aib-ghost{background:var(--zpp-c-secondary-bg,#fff) !important;border:var(--zpp-bw,1px) solid var(--zpp-c-secondary-border,#c3c4c7) !important;color:var(--zpp-c-secondary-text,#1d2327) !important}
+.zpp-aib-ghost:hover:not([disabled]){background:var(--zpp-c-secondary-hover,#f1f5f9) !important}
+.zpp-aib-green{background:#00a32a !important;border:1px solid #008a20 !important;color:#fff !important}
+.zpp-aib-green:hover:not([disabled]){background:#008a20 !important}
+.zpp-aib-result:empty{display:none}
+.zpp-aib-result{margin:14px 0 0;padding:10px 14px;border-left:4px solid #c3c4c7;background:#f6f7f7;font-size:12px}
+.zpp-aib-result.is-ok{border-color:#00a32a;background:#f0f8f2}
+.zpp-aib-result.is-warn{border-color:#dba617;background:#fcf9e8}
+.zpp-aib-result.is-error{border-color:#d63638;background:#fcf0f1}
+.zpp-aib-result.is-busy{border-color:#0a6bb5;background:#eff6ff}
+.zpp-aib-warn span{display:block;font-weight:700;margin:8px 0 4px}
+.zpp-aib-warn ul{margin:0 0 0 18px;list-style:disc}
+.zpp-aib-prev{margin:12px 0 0}
+.zpp-aib-prev iframe{display:block;width:100%;border:1px solid #dcdcde;border-radius:3px;background:#f1f5f9}
+.zpp-aib-refine{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--zpp-c-border,#e2e8f0)}
+.zpp-aib-refine[hidden]{display:none}
+.zpp-aib-refine .zpp-aib-note{margin:10px 0 0}
+.zpp-aib-ft{display:flex;justify-content:flex-end;gap:10px;padding:14px 22px;border-top:1px solid var(--zpp-c-border,#cbd5e1);background:var(--zpp-c-modal-bg,#fff)}
+/* ZPP_AIB_HIST: change history = small text bullets with (x) */
+.zpp-aib-hist{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:4px 14px}
+.zpp-aib-hist[hidden]{display:none}
+.zpp-aib-hist li{display:inline-flex;align-items:center;gap:6px;max-width:100%;margin:0;color:var(--zpp-c-text,#1d2327);font-size:var(--zpp-fs-small,12px);line-height:1.4}
+.zpp-aib-hist li::before{content:"\2022";color:var(--zpp-c-primary,#c1272d);font-weight:700}
+.zpp-aib-hist li span{min-width:0;overflow-wrap:anywhere}
+.zpp-aib-hist-x{flex:none;margin:0;padding:0 2px;border:0 !important;background:transparent !important;box-shadow:none !important;color:var(--zpp-c-muted,#787c82) !important;font-size:16px;line-height:1;cursor:pointer}
+.zpp-aib-hist-x:hover,.zpp-aib-hist-x:focus{color:var(--zpp-c-danger,#b32d2e) !important;outline:none}
+.zpp-aib-hist-x[disabled]{opacity:.4;cursor:not-allowed}
+.zpp-aib-note[hidden]{display:none}
+/* ZPP_AIB_USAGE: hourly request counter, bottom-left of the modal footer */
+.zpp-aib-usage{margin-right:auto;align-self:center;font-size:var(--zpp-fs-small,12px);line-height:1.4;color:var(--zpp-c-muted,#646970)}
+.zpp-aib-usage b{font-weight:700;color:var(--zpp-c-text,#1d2327)}
+.zpp-aib-usage.is-full,.zpp-aib-usage.is-full b{color:var(--zpp-c-danger,#b32d2e)}
