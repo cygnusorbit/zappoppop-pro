@@ -5,7 +5,7 @@ Tags: popup, modal, popup builder, optin, lead generation
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.004
+Stable tag: 1.0.16
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -101,5 +101,5 @@ ZapPopPop Pro communicates with external services only when the site administrat
 * New: Wave Overlay library preset.
 * Tweak: Module icons added.
 
-= 1.0.004 =
+= 1.0.16 =
 * Initial release of ZapPopPop Pro, the companion add-on for ZapPopPop.
