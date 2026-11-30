@@ -34,6 +34,11 @@ class ZapPopPop_Pro_Uninstall {
         wp_clear_scheduled_hook('zappoppop_wc_recover_send'); /* ZPP_WC_P4 */
         delete_option('zappoppop_pro_license');
         delete_option('zappoppop_pro_seed_ver');
+        delete_option('zappoppop_pro_lib_last'); /* ZPP_PRO_LIB_CLIENT */
+        delete_option('zappoppop_pro_lib_got');
+        delete_transient('zappoppop_pro_lib_catalog');
+        delete_transient('zappoppop_pro_lib_fail');
+        delete_transient('zappoppop_pro_lib_cool');
 
         $cfg = get_option('zappoppop_settings', array());
         if (is_array($cfg) && !empty($cfg['clean_on_uninstall'])) {

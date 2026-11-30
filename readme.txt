@@ -5,7 +5,7 @@ Tags: popup, modal, popup builder, optin, lead generation
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.16
+Stable tag: 1.0.17
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -64,6 +64,13 @@ ZapPopPop Pro communicates with external services only when the site administrat
 
 == Changelog ==
 
+= 1.0.17 =
+* Initial release of ZapPopPop Pro, the companion add-on for ZapPopPop.
+* New: Generate with AI in the builder. Describe a popup, preview it, apply changes or try another design, then open it in the builder.
+* New: Every change you ask for is kept as a small removable bullet under Want changes, so the AI remembers the change history. Works in the builder and on the Popups Library page.
+* New: A Requests this hour counter at the bottom left of the Generate with AI window shows how close you are to your hourly limit.
+* Tweak: The Generate with AI window follows your Theme page colours, buttons and fields.
+
 = 1.0.15 - 2026-11-28 =
 * Tweak: One notice on ZapPopPop screens lists every active add-on your licence does not cover, with a Check your licence link.
 
@@ -100,6 +107,3 @@ ZapPopPop Pro communicates with external services only when the site administrat
 * New: Licence page and automatic updates from zappoppop.com (Easy Digital Downloads).
 * New: Wave Overlay library preset.
 * Tweak: Module icons added.
-
-= 1.0.16 =
-* Initial release of ZapPopPop Pro, the companion add-on for ZapPopPop.

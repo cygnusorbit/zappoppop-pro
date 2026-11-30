@@ -1,0 +1,7 @@
+/* ZPP_PRO_LIB_CLIENT */
+.zpp-lib-store-bar{display:inline-flex;align-items:center;gap:8px;margin-left:12px;font-size:12px;color:#64748b}
+.zpp-lib-store-note{margin:12px 0}
+.zpp-lib-lightbox{position:fixed;inset:0;z-index:100100;background:rgba(15,23,42,.72);display:flex;align-items:center;justify-content:center;padding:24px}
+.zpp-lib-lightbox-in{position:relative;max-width:min(920px,100%);max-height:100%;background:#fff;border-radius:10px;padding:12px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.zpp-lib-lightbox-in img{display:block;max-width:100%;max-height:calc(100vh - 120px);margin:0 auto;border-radius:6px}
+.zpp-lib-lightbox-x{position:absolute;top:-14px;right:-14px}

@@ -3,7 +3,7 @@
  * Plugin Name: ZapPopPop Pro
  * Plugin URI: https://zappoppop.com/
  * Description: Pro add-on for ZapPopPop: extra builder elements, modules, templates, A/B Campaigns and Statistics.
- * Version: 1.0.16
+ * Version: 1.0.17
  * Requires at least: 5.8
  * Requires PHP: 7.4
  * Author: ZapPopPop
@@ -21,7 +21,7 @@ if (defined('ZAPPOPPOP_PRO_VERSION')) {
     return;
 }
 
-define('ZAPPOPPOP_PRO_VERSION', '1.0.16');
+define('ZAPPOPPOP_PRO_VERSION', '1.0.17');
 define('ZAPPOPPOP_PRO_FILE', __FILE__);
 define('ZAPPOPPOP_PRO_PATH', plugin_dir_path(__FILE__));
 define('ZAPPOPPOP_PRO_URL', plugin_dir_url(__FILE__));
@@ -68,6 +68,7 @@ foreach (array(
     'ZAPPOPPOP_PRO_EDD_ID_DOUBLE_OPTIN' => 3675,
     'ZAPPOPPOP_PRO_EDD_ID_AUTORESPONDER' => 3677,
     'ZAPPOPPOP_PRO_EDD_ID_SECURITY' => 3679,
+    'ZAPPOPPOP_PRO_EDD_ID_OAUTH' => 3784, /* ZPP_OAUTH_PASS: 0 = not on sale yet (hidden, no store calls). Put the Download ID here once the store Download exists. */
 ) as $zappoppop_pro_const => $zappoppop_pro_id) {
     if (!defined($zappoppop_pro_const)) {
         define($zappoppop_pro_const, $zappoppop_pro_id);

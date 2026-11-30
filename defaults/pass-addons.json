@@ -76,6 +76,13 @@
             "name": "WooCommerce Cart",
             "description": "WooCommerce Cart & Recovery for ZapPopPop Pro: show popups by cart contents, free-shipping bars, coupons, upsells and abandoned-cart emails.",
             "icon": "dashicons-cart"
+        },
+        {
+            "slug": "zappoppop-pro-oauth",
+            "const": "ZAPPOPPOP_PRO_EDD_ID_OAUTH",
+            "name": "OAuth Sign-in",
+            "description": "OAuth Sign-in for ZapPopPop Pro: lets Claude and ChatGPT connect to the AI & MCP endpoint without sharing an application password.",
+            "icon": "dashicons-admin-network"
         }
     ]
 }
