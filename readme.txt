@@ -5,7 +5,7 @@ Tags: popup, modal, popup builder, optin, lead generation
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.17
+Stable tag: 1.0.18
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -63,6 +63,11 @@ ZapPopPop Pro communicates with external services only when the site administrat
 * expr-eval 2.0.2 - MIT - https://github.com/silentmatt/expr-eval (bundled in `assets/lib/`).
 
 == Changelog ==
+
+= 1.0.18 =
+* Tweak: Color pickers in Pro settings, including Side Tabs and Popup Overlay, use the same square picker with opacity as the rest of the builder.
+* Tweak: Merge tag buttons and menus in the Double Opt-In, Autoresponder and Popup Positions add-ons match the Mailchimp add-on and follow your Theme page colours (add-on version 1.0.2).
+* Works with the new Show On and Default Display Location options in ZapPopPop 1.0.18.
 
 = 1.0.17 =
 * Initial release of ZapPopPop Pro, the companion add-on for ZapPopPop.

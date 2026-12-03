@@ -49,3 +49,9 @@
 .zpp-aib-usage{margin-right:auto;align-self:center;font-size:var(--zpp-fs-small,12px);line-height:1.4;color:var(--zpp-c-muted,#646970)}
 .zpp-aib-usage b{font-weight:700;color:var(--zpp-c-text,#1d2327)}
 .zpp-aib-usage.is-full,.zpp-aib-usage.is-full b{color:var(--zpp-c-danger,#b32d2e)}
+
+/* ZPP_AIB_SELECT: dialog sits outside the themed page area (also on the Library), so the dropdown carries its own arrow and sizing */
+.zpp-aib-in.zpp-aib-sel{-webkit-appearance:none;-moz-appearance:none;appearance:none;box-sizing:border-box;height:var(--zpp-h-input,32px);line-height:normal;padding:0 28px 0 10px;border:var(--zpp-bw,1px) solid var(--zpp-c-input-border,#8c8f94);border-radius:var(--zpp-r-input,3px);background-color:var(--zpp-c-input-bg,#fff);background-image:url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2712%27%20height%3D%2712%27%20viewBox%3D%270%200%2012%2012%27%3E%3Cpath%20d%3D%27M2%204l4%204%204-4%27%20fill%3D%27none%27%20stroke%3D%27%23787c82%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E");background-repeat:no-repeat;background-position:right 9px center;background-size:12px 12px;color:var(--zpp-c-input-text,#1e293b);font-size:var(--zpp-fs-input,12px);text-overflow:ellipsis;cursor:pointer;vertical-align:middle}
+.zpp-aib-in.zpp-aib-sel::-ms-expand{display:none}
+.zpp-aib-in.zpp-aib-sel:hover{border-color:var(--zpp-c-input-focus,#c1272d)}
+.zpp-aib-in.zpp-aib-sel:focus{outline:none;border-color:var(--zpp-c-input-focus,#c1272d);box-shadow:none}

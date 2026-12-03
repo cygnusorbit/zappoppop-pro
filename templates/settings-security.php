@@ -33,8 +33,8 @@ $geoip_service          = isset($s['geoip_service']) ? $s['geoip_service'] : (is
             <th scope="row"><?php esc_html_e('Google reCAPTCHA', 'zappoppop-pro'); ?></th>
             <td>
                 <input type="hidden" name="settings[enable_recaptcha]" value="0">
-                <label>
-                    <input type="checkbox" name="settings[enable_recaptcha]" value="1" <?php checked($enable_recaptcha); ?>>
+                <label class="zpp-tgl-row">
+                    <input type="checkbox" class="zpp-tgl" name="settings[enable_recaptcha]" value="1" <?php checked($enable_recaptcha); ?>>
                     <?php esc_html_e('Enable Google reCAPTCHA verification on all lead submission forms', 'zappoppop-pro'); ?>
                 </label>
             </td>
@@ -70,8 +70,8 @@ $geoip_service          = isset($s['geoip_service']) ? $s['geoip_service'] : (is
             <th scope="row"><?php esc_html_e('IP Geo-Targeting', 'zappoppop-pro'); ?></th>
             <td>
                 <input type="hidden" name="settings[ip_geotargeting]" value="0">
-                <label>
-                    <input type="checkbox" name="settings[ip_geotargeting]" value="1" <?php checked($ip_geotargeting); ?>>
+                <label class="zpp-tgl-row">
+                    <input type="checkbox" class="zpp-tgl" name="settings[ip_geotargeting]" value="1" <?php checked($ip_geotargeting); ?>>
                     <?php esc_html_e('Enable IP-based country and regional targeting rules', 'zappoppop-pro'); ?>
                 </label>
             </td>

@@ -166,11 +166,16 @@ class ZapPopPop_Custom_Code {
     protected static $js = array();
 
     /** One script tag per popup: a syntax error in one popup's code never stops another popup's code. */
-    public static function js_tag($id, $js) {
+    public static function js_code($id, $js) {
         $js = str_ireplace(array('</script', '<!--'), array('<\\/script', '<\\!--'), (string) $js);
-        return "\n<script id=\"zappoppop-custom-js-" . $id . "\">\n(function(){var uid=" . json_encode((string) $id) . ";function run(){var popup=document.getElementById('zappoppop-popup-'+uid);if(!popup){return;}(function(popup,uid,\$){\n"
+        return "(function(){var uid=" . wp_json_encode((string) $id) . ";function run(){var popup=document.getElementById('zappoppop-popup-'+uid);if(!popup){return;}(function(popup,uid,\$){\n"
             . $js
-            . "\n}).call(popup,popup,uid,window.jQuery);}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}})();\n</script>\n";
+            . "\n}).call(popup,popup,uid,window.jQuery);}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}})();";
+    }
+
+    /* Kept for backwards compatibility: returns the escaped <script> tag as a string. */
+    public static function js_tag($id, $js) {
+        return wp_get_inline_script_tag(self::js_code($id, $js), array('id' => 'zappoppop-custom-js-' . sanitize_key((string) $id)));
     }
 
     protected static function queue_js($id, $js) {
@@ -182,7 +187,7 @@ class ZapPopPop_Custom_Code {
         $hooked = true;
         add_action('wp_footer', function () {
             foreach (ZapPopPop_Custom_Code::pending() as $id => $js) {
-                echo ZapPopPop_Custom_Code::js_tag($id, $js); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- admin-authored code, saved only with unfiltered_html
+                wp_print_inline_script_tag(ZapPopPop_Custom_Code::js_code($id, $js), array('id' => 'zappoppop-custom-js-' . sanitize_key((string) $id)));
             }
         }, 100);
     }

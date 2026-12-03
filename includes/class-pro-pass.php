@@ -34,6 +34,7 @@ class ZapPopPop_Pro_Pass {
         add_filter('pre_set_site_transient_update_plugins', array(__CLASS__, 'inject'), 20);
         add_filter('plugins_api', array(__CLASS__, 'plugin_info'), 20, 3);
         add_action('admin_notices', array(__CLASS__, 'admin_notice'));
+        add_action('load-update-core.php', array(__CLASS__, 'on_check_again')); /* ZAPPOPPOP_CHECK_AGAIN */
     }
 
     /* ------------------------------------------------------------------ product list */
@@ -294,7 +295,8 @@ class ZapPopPop_Pro_Pass {
             }
             $full    = self::products();
             $full    = isset($full[$slug]) ? $full[$slug] : null;
-            $can     = ($full && self::installed_version($full) === '' && self::installable($full) !== null);
+            $latest  = ($full && self::installed_version($full) === '') ? self::installable($full) : null; /* ZAPPOPPOP_ADDON_STORE_VER */
+            $can     = ($latest !== null);
             $items[] = array(
                 'slug'        => $slug,
                 'file'        => $slug . '/' . $slug . '.php',
@@ -304,6 +306,7 @@ class ZapPopPop_Pro_Pass {
                 'url'         => trailingslashit($store) . 'downloads/' . $slug . '/',
                 'icon'        => $p['icon'],
                 'badge'       => __('All Access', 'zappoppop-pro'),
+                'version'     => ($latest && !empty($latest->new_version)) ? (string) $latest->new_version : '',
             );
         }
         return $items;
@@ -315,6 +318,15 @@ class ZapPopPop_Pro_Pass {
         foreach (array_keys(self::products()) as $slug) {
             delete_site_transient(self::CACHE . md5($slug));
         }
+    }
+
+    /** WordPress's "Check again" link (update-core.php?force-check=1) also drops the cached store answers, so a new add-on version shows at once. */
+    public static function on_check_again() {
+        // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only flag set by WordPress core's own Check again link; only a cache is cleared
+        if (!isset($_GET['force-check']) || !current_user_can('update_plugins')) {
+            return;
+        }
+        self::clear_cache();
     }
 
     protected static function info($p, $ver) {

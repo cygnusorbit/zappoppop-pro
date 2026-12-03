@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ZapPopPop Pro 1.0.14\n"
+"Project-Id-Version: ZapPopPop Pro 1.0.17\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zappoppop-pro\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-28T04:19:29+00:00\n"
+"POT-Creation-Date: 2026-11-30T13:34:53+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: scripts/make-pot.py\n"
 "X-Domain: zappoppop-pro\n"
@@ -39,680 +39,6 @@ msgstr ""
 msgid ""
 msgstr ""
 
-#: _to_delete/includes/modules/class-zappoppop-ajax-getresponse.php:21 _to_delete/includes/modules/class-zappoppop-ajax-mailchimp.php:22
-msgid "Permission denied."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-ajax-getresponse.php:25
-msgid "Enter a valid GetResponse API key."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-ajax-mailchimp.php:26
-msgid "Enter a valid MailChimp API key (for example 0123456789abcdef-us21)."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-autoresponder.php:95 includes/class-pro-module-html-strings.php:135
-msgid "Welcome! Here is your reward"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-autoresponder.php:96
-msgid "Thank you for subscribing!\n\nEnjoy your offer."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-double-optin.php:18
-msgid "Please confirm your email address"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-double-optin.php:19
-msgid "Dear visitor!\n\nPlease confirm your email address by clicking the following link:\n<a href=\"{{confirmation-url}}\">{{confirmation-url}}</a>\n\nThanks."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-double-optin.php:22
-msgid "Thank you!"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-double-optin.php:22 assets/js/zappoppop-pro-i18n-catalog.js:144
-msgid "Your email address successfully confirmed."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-getresponse.php:210 _to_delete/includes/modules/class-zappoppop-mailchimp.php:222
-msgid "Invalid API key."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-getresponse.php:232
-msgid "GetResponse returned HTTP %d."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-getresponse.php:252
-msgid "Email Address"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-getresponse.php:252
-msgid "Full name"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-getresponse.php:265
-msgid "API key or campaign is missing."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-getresponse.php:267 _to_delete/includes/modules/class-zappoppop-mailchimp.php:304
-msgid "Invalid email address."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-mailchimp.php:246
-msgid "MailChimp returned HTTP %d."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-mailchimp.php:263 _to_delete/includes/modules/class-zappoppop-mailchimp.php:277
-msgid "Select an audience first."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-mailchimp.php:266
-msgid "Email address"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-mailchimp.php:302
-msgid "API key or audience is missing."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-protect.php:207 _to_delete/includes/modules/class-zappoppop-protect.php:215 _to_delete/includes/modules/class-zappoppop-protect.php:278
-msgid "ZapPopPop submissions"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-side-tabs.php:117
-msgid "Offer"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:372
-msgid "(no title)"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:391 _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:397 assets/js/zappoppop-pro-i18n-catalog.js:17
-msgid "All roles"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:391 _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:398
-msgid "Visitors (logged out)"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:399 _to_delete/includes/modules/class-zappoppop-woo-cart.php:722
-msgid "Search..."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:400 _to_delete/includes/modules/class-zappoppop-woo-cart.php:723
-msgid "Nothing found."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:401 assets/js/zappoppop-pro-i18n-catalog.js:90
-msgid "Popup Targeting"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:402 assets/js/zappoppop-pro-i18n-catalog.js:132
-msgid "Turn the entire Targeting Triggers setting on or off"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:403 assets/js/zappoppop-pro-i18n-catalog.js:58
-msgid "Enable Targeting Triggers"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:404
-msgid "OnLoad"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:405
-msgid "OnScroll"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:406
-msgid "OnExit"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:407
-msgid "OnInactivity"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:408 assets/js/zappoppop-pro-i18n-catalog.js:39
-msgid "Choose when the popup appears. Until one is selected the popup keeps its default behavior."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:409 assets/js/zappoppop-pro-i18n-catalog.js:121
-msgid "Target Properties"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:410 assets/js/zappoppop-pro-i18n-catalog.js:88
-msgid "Periodicity"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:411 assets/js/zappoppop-pro-i18n-catalog.js:60
-msgid "Every time"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:412 assets/js/zappoppop-pro-i18n-catalog.js:82
-msgid "Once only"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:413 assets/js/zappoppop-pro-i18n-catalog.js:83
-msgid "Once per period"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:414 assets/js/zappoppop-pro-i18n-catalog.js:108
-msgid "Show again after"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:415
-msgid "hrs"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:416 assets/js/zappoppop-pro-i18n-catalog.js:117 includes/class-pro-module-html-strings.php:118
-msgid "Start delay"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:417
-msgid "sec"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:418 assets/js/zappoppop-pro-i18n-catalog.js:41
-msgid "Close delay"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:419
-msgid "Close delay 0 keeps the popup open until it is closed."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:420 assets/js/zappoppop-pro-i18n-catalog.js:101
-msgid "Scrolling offset"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:421 assets/js/zappoppop-pro-i18n-catalog.js:102
-msgid "Scrolling offset unit"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:422 assets/js/zappoppop-pro-i18n-catalog.js:67
-msgid "Inactivity delay"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:423 assets/js/zappoppop-pro-i18n-catalog.js:14
-msgid "Activity"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:424 assets/js/zappoppop-pro-i18n-catalog.js:20
-msgid "Always"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:425 assets/js/zappoppop-pro-i18n-catalog.js:36
-msgid "Certain period"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:426 includes/class-pro-module-html-strings.php:76
-msgid "From"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:427
-msgid "End"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:428 assets/js/zappoppop-pro-i18n-catalog.js:137
-msgid "User Roles"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:429 assets/js/zappoppop-pro-i18n-catalog.js:113
-msgid "Site Area"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:430 assets/js/zappoppop-pro-i18n-catalog.js:114
-msgid "Sitewide"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:431 assets/js/zappoppop-pro-i18n-catalog.js:65
-msgid "Homepage"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:432 assets/js/zappoppop-pro-i18n-catalog.js:92
-msgid "Posts"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:433 assets/js/zappoppop-pro-i18n-catalog.js:87
-msgid "Pages"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:434
-msgid "URL"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:435 assets/js/zappoppop-pro-i18n-catalog.js:35
-msgid "Categories"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:436 templates/ab/toolbar.php:7
-msgid "All"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:437 assets/js/zappoppop-pro-i18n-catalog.js:115
-msgid "Specific"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:438 assets/js/zappoppop-pro-i18n-catalog.js:18
-msgid "Also show on category archive pages"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:439 assets/js/zappoppop-pro-i18n-catalog.js:120
-msgid "Tags"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:440 assets/js/zappoppop-pro-i18n-catalog.js:19
-msgid "Also show on tag archive pages"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:441 assets/js/zappoppop-pro-i18n-catalog.js:12
-msgid "A post matches when it is in any selected category, tag or post list."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:442 assets/js/zappoppop-pro-i18n-catalog.js:16
-msgid "All pages"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:443 assets/js/zappoppop-pro-i18n-catalog.js:116
-msgid "Specific pages"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:444
-msgid "URL contains"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-targeting-triggers.php:445 assets/js/zappoppop-pro-i18n-catalog.js:84
-msgid "One per line. The popup shows when the page address contains any of them. Empty = every URL."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:703 includes/class-pro-module-strings.php:68
-msgid "WooCommerce Cart"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:704 assets/js/zappoppop-pro-i18n-catalog.js:131
-msgid "Turn the WooCommerce cart features for this popup on or off"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:705 assets/js/zappoppop-pro-i18n-catalog.js:59
-msgid "Enable WooCommerce Cart"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:706 assets/js/zappoppop-pro-i18n-catalog.js:34
-msgid "Cart-aware display rules and live cart text for this popup."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:707 assets/js/zappoppop-pro-i18n-catalog.js:140
-msgid "WooCommerce is not active on this site, so the cart rules are ignored."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:708 assets/js/zappoppop-pro-i18n-catalog.js:111
-msgid "Show this popup when the cart is"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:709
-msgid "Any"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:710 assets/js/zappoppop-pro-i18n-catalog.js:64
-msgid "Has items"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:711 assets/js/zappoppop-pro-i18n-catalog.js:55
-msgid "Empty"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:712 assets/js/zappoppop-pro-i18n-catalog.js:56
-msgid "Empty ignores the conditions below."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:713 assets/js/zappoppop-pro-i18n-catalog.js:31
-msgid "Cart conditions"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:714 assets/js/zappoppop-pro-i18n-catalog.js:72
-msgid "Minimum items"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:715 assets/js/zappoppop-pro-i18n-catalog.js:73
-msgid "Minimum subtotal"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:716 assets/js/zappoppop-pro-i18n-catalog.js:69
-msgid "Maximum subtotal"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:717
-msgid "items"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:718
-msgid "A value of 0 turns that condition off."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:719 assets/js/zappoppop-pro-i18n-catalog.js:94
-msgid "Product IDs"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:720 assets/js/zappoppop-pro-i18n-catalog.js:43
-msgid "Comma-separated. The popup shows when any of these products is in the cart. Empty = off."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:721 assets/js/zappoppop-pro-i18n-catalog.js:95
-msgid "Product categories"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:724 assets/js/zappoppop-pro-i18n-catalog.js:76
-msgid "No product categories found."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:725 assets/js/zappoppop-pro-i18n-catalog.js:125
-msgid "The popup shows when the cart holds a product from any selected category. None selected = off."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:726 assets/js/zappoppop-pro-i18n-catalog.js:110
-msgid "Show right after an item is added to the cart"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:727 assets/js/zappoppop-pro-i18n-catalog.js:141
-msgid "Works with AJAX add to cart and the cart block. Shown once per page view, and only when the conditions above match."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:728 assets/js/zappoppop-pro-i18n-catalog.js:62
-msgid "Free shipping"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:729 assets/js/zappoppop-pro-i18n-catalog.js:63
-msgid "Free shipping threshold"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:730
-msgid "0 = detect it from your WooCommerce free shipping method."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:731 assets/js/zappoppop-pro-i18n-catalog.js:51
-msgid "Dynamic text"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:732
-msgid "Type these into any text layer. Live Preview shows sample values; visitors see their own cart."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:733 assets/js/zappoppop-pro-i18n-catalog.js:33
-msgid "Cart total"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:734 assets/js/zappoppop-pro-i18n-catalog.js:32
-msgid "Cart subtotal"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:735 assets/js/zappoppop-pro-i18n-catalog.js:80
-msgid "Number of items"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:736 assets/js/zappoppop-pro-i18n-catalog.js:21
-msgid "Amount left for free shipping"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:737 assets/js/zappoppop-pro-i18n-catalog.js:23
-msgid "Applied coupon code"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:738 assets/js/zappoppop-pro-i18n-catalog.js:46
-msgid "Coupon"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:739 assets/js/zappoppop-pro-i18n-catalog.js:47
-msgid "Coupon code"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:740
-msgid "An existing WooCommerce coupon. It fills {coupon_code} and the countdown. The code is visible in the page source, so do not use a private code."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:741 assets/js/zappoppop-pro-i18n-catalog.js:25
-msgid "Apply it to the cart automatically"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:742 assets/js/zappoppop-pro-i18n-catalog.js:139
-msgid "When the popup opens"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:743 assets/js/zappoppop-pro-i18n-catalog.js:138
-msgid "When a button is clicked"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:744
-msgid "Give a button the link #zpp-apply-coupon."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:745 assets/js/zappoppop-pro-i18n-catalog.js:85
-msgid "Only this code can be applied. If it is invalid or expired, nothing happens."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:746 assets/js/zappoppop-pro-i18n-catalog.js:48
-msgid "Coupon countdown"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:747 assets/js/zappoppop-pro-i18n-catalog.js:49
-msgid "Coupon expiry date"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:748 assets/js/zappoppop-pro-i18n-catalog.js:109
-msgid "Show on pages"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:749 assets/js/zappoppop-pro-i18n-catalog.js:22
-msgid "Anywhere"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:750 assets/js/zappoppop-pro-i18n-catalog.js:97
-msgid "Product pages"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:751 assets/js/zappoppop-pro-i18n-catalog.js:104
-msgid "Selected products"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:752
-msgid "Product pages: the popup is not shown on any other page. Selected products: only on the products or categories below (none selected = every product page)."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:753 assets/js/zappoppop-pro-i18n-catalog.js:98
-msgid "Products"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:754 assets/js/zappoppop-pro-i18n-catalog.js:42
-msgid "Comma-separated product IDs. Empty = off."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:755 assets/js/zappoppop-pro-i18n-catalog.js:96
-msgid "Product page categories"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:756 assets/js/zappoppop-pro-i18n-catalog.js:127
-msgid "This rule is checked on the server, so it also works with full-page caches."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:757 assets/js/zappoppop-pro-i18n-catalog.js:133
-msgid "Upsell"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:758 assets/js/zappoppop-pro-i18n-catalog.js:81
-msgid "Offer an upsell product"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:759 assets/js/zappoppop-pro-i18n-catalog.js:40
-msgid "Chosen by you"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:760 assets/js/zappoppop-pro-i18n-catalog.js:27
-msgid "Automatic"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:761 assets/js/zappoppop-pro-i18n-catalog.js:134
-msgid "Upsell product ID"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:762 assets/js/zappoppop-pro-i18n-catalog.js:126
-msgid "The product to offer. A variation ID is allowed."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:763
-msgid "Automatic uses the cross-sells of the visitor's cart, then the upsells of the products in it. Set them on each WooCommerce product."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:764 assets/js/zappoppop-pro-i18n-catalog.js:124
-msgid "The popup is not shown when no upsell is available, for example when the product is already in the cart or out of stock."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:765
-msgid "Give a button the link #zpp-add-upsell to add the product to the cart (the popup then closes), or #zpp-view-upsell to open its page. Variable products can only use the view link."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:766 assets/js/zappoppop-pro-i18n-catalog.js:135
-msgid "Upsell product name"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:767 assets/js/zappoppop-pro-i18n-catalog.js:136
-msgid "Upsell product price"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:768 assets/js/zappoppop-pro-i18n-catalog.js:13
-msgid "Abandoned cart email"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:769 assets/js/zappoppop-pro-i18n-catalog.js:106
-msgid "Send a cart reminder email"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:770
-msgid "Sent once to visitors who submit this popup's form with the consent box ticked and items in their cart. Nothing is saved without consent."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:771 assets/js/zappoppop-pro-i18n-catalog.js:107
-msgid "Send after"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:772
-msgid "minutes"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:773 assets/js/zappoppop-pro-i18n-catalog.js:45
-msgid "Consent field name"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:774
-msgid "Add a checkbox layer to the form (for example \"Email me a reminder about my cart\") and type the same name in its Advanced > Field name. Unticked = nothing is saved."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:775 assets/js/zappoppop-pro-i18n-catalog.js:54
-msgid "Email subject"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:776 _to_delete/includes/modules/class-zappoppop-woo-recover.php:385 assets/js/zappoppop-pro-i18n-catalog.js:142
-msgid "You left something in your cart"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:777 assets/js/zappoppop-pro-i18n-catalog.js:53
-msgid "Email message"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:778 _to_delete/includes/modules/class-zappoppop-woo-recover.php:393 assets/js/zappoppop-pro-i18n-catalog.js:143
-msgid "Your cart is saved. Come back any time to finish your order."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:779
-msgid "Coupon code (optional)"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:780 assets/js/zappoppop-pro-i18n-catalog.js:112
-msgid "Shown in the email and applied when the visitor returns to the cart. Use a real WooCommerce coupon."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:781
-msgid "No email is sent if an order was placed with the same address. Every email has an unsubscribe link; unsubscribed addresses are never saved again. Sending uses WordPress cron and wp_mail()."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:782
-msgid "The countdown and expiry date come from the coupon's real expiry date in WooCommerce."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-cart.php:783
-msgid "Free shipping bar: add a Progress Bar layer, set its mode to \"Auto: WooCommerce free shipping\" and write its label like: Add {shipping_remaining} for free shipping || You got free shipping!"
-msgstr ""
-
-#. translators: %s: coupon code
-#: _to_delete/includes/modules/class-zappoppop-woo-recover.php:401
-msgid "Use code %s at checkout."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-recover.php:408
-msgid "Return to your cart"
-msgstr ""
-
-#. translators: %s: site name
-#: _to_delete/includes/modules/class-zappoppop-woo-recover.php:411
-msgid "You are receiving this because you asked for a cart reminder on %s."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-recover.php:412 _to_delete/includes/modules/class-zappoppop-woo-recover.php:433
-msgid "Unsubscribe"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-recover.php:432
-msgid "You have been unsubscribed. We will not send you cart reminders again."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-recover.php:432
-msgid "This unsubscribe link is not valid."
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-recover.php:506 _to_delete/includes/modules/class-zappoppop-woo-recover.php:514
-msgid "ZapPopPop abandoned cart emails"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-recover.php:530
-msgid "Abandoned cart emails"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-recover.php:533
-msgid "Email"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-recover.php:534 includes/stats/class-admin-stats.php:94 templates/license-edd.php:73 templates/ab/table.php:24
-msgid "Status"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-recover.php:535
-msgid "Saved on"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-recover.php:536
-msgid "Cart lines"
-msgstr ""
-
-#: _to_delete/includes/modules/class-zappoppop-woo-recover.php:558
-msgid "The address is kept on a do-not-email list because the person unsubscribed."
-msgstr ""
-
-#: _to_delete/modules/acc-popup-overlay/admin.js:163
-msgid "Maximum of 20 custom backgrounds."
-msgstr ""
-
-#: _to_delete/modules/acc-popup-overlay/admin.js:170
-msgid "Delete this background?"
-msgstr ""
-
-#: _to_delete/modules/acc-popup-overlay/admin.js:179
-msgid "WordPress Media is unavailable. Enter image URL (JPG/PNG):"
-msgstr ""
-
-#: _to_delete/modules/acc-popup-overlay/admin.js:199
-msgid "Please choose a JPEG or PNG image (.jpg, .jpeg, .png)."
-msgstr ""
-
-#: _to_delete/modules/acc-popup-overlay/admin.js:202
-msgid "Please enter the animation HTML / JS."
-msgstr ""
-
 #: assets/js/stats.js:31 assets/js/stats.js:45
 msgid "Error"
 msgstr ""
@@ -735,16 +61,68 @@ msgstr ""
 msgid "5 Stars"
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:12
+msgid "A post matches when it is in any selected category, tag or post list."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:13
+msgid "Abandoned cart email"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:14
+msgid "Activity"
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:15
 msgid "Add field"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:16
+msgid "All pages"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:17
+msgid "All roles"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:18
+msgid "Also show on category archive pages"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:19
+msgid "Also show on tag archive pages"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:20
+msgid "Always"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:21
+msgid "Amount left for free shipping"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:22
+msgid "Anywhere"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:23
+msgid "Applied coupon code"
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:24
 msgid "Apply Image Select Size Preset"
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:25
+msgid "Apply it to the cart automatically"
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:26 templates/builder/elements/elem-08-progress.php:13
 msgid "Auto: WooCommerce free shipping"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:27
+msgid "Automatic"
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:28
@@ -759,6 +137,30 @@ msgstr ""
 msgid "Bottom right"
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:31
+msgid "Cart conditions"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:32
+msgid "Cart subtotal"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:33
+msgid "Cart total"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:34
+msgid "Cart-aware display rules and live cart text for this popup."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:35
+msgid "Categories"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:36
+msgid "Certain period"
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:37
 msgid "Change Progress Bar"
 msgstr ""
@@ -767,32 +169,128 @@ msgstr ""
 msgid "Change Progress Mode"
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:39
+msgid "Choose when the popup appears. Until one is selected the popup keeps its default behavior."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:40
+msgid "Chosen by you"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:41
+msgid "Close delay"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:42
+msgid "Comma-separated product IDs. Empty = off."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:43
+msgid "Comma-separated. The popup shows when any of these products is in the cart. Empty = off."
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:44
 msgid "Confirmation URL"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:45
+msgid "Consent field name"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:46
+msgid "Coupon"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:47
+msgid "Coupon code"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:48
+msgid "Coupon countdown"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:49
+msgid "Coupon expiry date"
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:50
 msgid "Default Rating"
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:51
+msgid "Dynamic text"
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:52
 msgid "Email me a reminder about my cart"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:53
+msgid "Email message"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:54
+msgid "Email subject"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:55
+msgid "Empty"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:56
+msgid "Empty ignores the conditions below."
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:57 includes/class-pro-module-html-strings.php:64
 msgid "Enable Double Opt-In"
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:58
+msgid "Enable Targeting Triggers"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:59
+msgid "Enable WooCommerce Cart"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:60
+msgid "Every time"
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:61
 msgid "Fill the rating from a URL query parameter, e.g. ?rating=4."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:62
+msgid "Free shipping"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:63
+msgid "Free shipping threshold"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:64
+msgid "Has items"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:65
+msgid "Homepage"
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:66
 msgid "How many stars or icons the rating scale shows."
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:67
+msgid "Inactivity delay"
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:68
 msgid "Insert subscriber value"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:69
+msgid "Maximum subtotal"
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:70
@@ -803,12 +301,24 @@ msgstr ""
 msgid "Middle right"
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:72
+msgid "Minimum items"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:73
+msgid "Minimum subtotal"
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:74
 msgid "New Image Select Preset"
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:75
 msgid "No field selected"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:76
+msgid "No product categories found."
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:77
@@ -823,20 +333,80 @@ msgstr ""
 msgid "Number of Stars"
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:80
+msgid "Number of items"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:81
+msgid "Offer an upsell product"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:82
+msgid "Once only"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:83
+msgid "Once per period"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:84
+msgid "One per line. The popup shows when the page address contains any of them. Empty = every URL."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:85
+msgid "Only this code can be applied. If it is invalid or expired, nothing happens."
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:86
 msgid "Open"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:87
+msgid "Pages"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:88
+msgid "Periodicity"
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:89
 msgid "Picture"
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:90
+msgid "Popup Targeting"
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:91 includes/class-pro-module-html-strings.php:99
 msgid "Popup position"
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:92
+msgid "Posts"
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:93
 msgid "Pre-selected rating when the form loads. Choose No rating to leave it empty."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:94
+msgid "Product IDs"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:95
+msgid "Product categories"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:96
+msgid "Product page categories"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:97
+msgid "Product pages"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:98
+msgid "Products"
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:99
@@ -847,12 +417,72 @@ msgstr ""
 msgid "Save Changes"
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:101
+msgid "Scrolling offset"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:102
+msgid "Scrolling offset unit"
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:103
 msgid "Select icon"
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:104
+msgid "Selected products"
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:105 includes/class-pro-module-html-strings.php:110
 msgid "Send Welcome Email"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:106
+msgid "Send a cart reminder email"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:107
+msgid "Send after"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:108
+msgid "Show again after"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:109
+msgid "Show on pages"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:110
+msgid "Show right after an item is added to the cart"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:111
+msgid "Show this popup when the cart is"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:112
+msgid "Shown in the email and applied when the visitor returns to the cart. Use a real WooCommerce coupon."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:113
+msgid "Site Area"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:114
+msgid "Sitewide"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:115
+msgid "Specific"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:116
+msgid "Specific pages"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:117 includes/class-pro-module-html-strings.php:118
+msgid "Start delay"
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:118
@@ -863,12 +493,36 @@ msgstr ""
 msgid "Subscriber values"
 msgstr ""
 
+#: assets/js/zappoppop-pro-i18n-catalog.js:120
+msgid "Tags"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:121
+msgid "Target Properties"
+msgstr ""
+
 #: assets/js/zappoppop-pro-i18n-catalog.js:122 includes/class-pro-module-html-strings.php:127
 msgid "Thank you. We have already got your request."
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:123
 msgid "The URL parameter to read, e.g. rating for ?rating=4."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:124
+msgid "The popup is not shown when no upsell is available, for example when the product is already in the cart or out of stock."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:125
+msgid "The popup shows when the cart holds a product from any selected category. None selected = off."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:126
+msgid "The product to offer. A variation ID is allowed."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:127
+msgid "This rule is checked on the server, so it also works with full-page caches."
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:128
@@ -881,6 +535,62 @@ msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:130
 msgid "Top right"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:131
+msgid "Turn the WooCommerce cart features for this popup on or off"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:132
+msgid "Turn the entire Targeting Triggers setting on or off"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:133
+msgid "Upsell"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:134
+msgid "Upsell product ID"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:135
+msgid "Upsell product name"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:136
+msgid "Upsell product price"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:137
+msgid "User Roles"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:138
+msgid "When a button is clicked"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:139
+msgid "When the popup opens"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:140
+msgid "WooCommerce is not active on this site, so the cart rules are ignored."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:141
+msgid "Works with AJAX add to cart and the cart block. Shown once per page view, and only when the conditions above match."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:142
+msgid "You left something in your cart"
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:143
+msgid "Your cart is saved. Come back any time to finish your order."
+msgstr ""
+
+#: assets/js/zappoppop-pro-i18n-catalog.js:144
+msgid "Your email address successfully confirmed."
 msgstr ""
 
 #: assets/js/zappoppop-pro-i18n-catalog.js:145
@@ -973,11 +683,11 @@ msgstr ""
 msgid "Activate your licence to enable automatic updates for this plugin."
 msgstr ""
 
-#: includes/class-pro-edd-updater.php:60 includes/class-pro-extensions.php:110 includes/class-pro-plugin.php:171 templates/license-edd.php:89 templates/locked-page.php:25 templates/settings-security.php:19
+#: includes/class-pro-edd-updater.php:60 includes/class-pro-extensions.php:110 includes/class-pro-plugin.php:174 includes/library/class-pro-library-client.php:319 templates/license-edd.php:89 templates/locked-page.php:25 templates/settings-security.php:19
 msgid "Activate licence"
 msgstr ""
 
-#: includes/class-pro-edd-updater.php:77
+#: includes/class-pro-edd-updater.php:86
 msgid "ZapPopPop Pro add-on."
 msgstr ""
 
@@ -1029,11 +739,11 @@ msgstr ""
 msgid "Lifetime"
 msgstr ""
 
-#: includes/class-pro-edd.php:280 includes/class-pro-pass.php:396 templates/license-edd.php:18 templates/ab/table.php:106 templates/ab/toolbar.php:8
+#: includes/class-pro-edd.php:280 includes/class-pro-pass.php:424 templates/license-edd.php:18 templates/ab/table.php:106 templates/ab/toolbar.php:8
 msgid "Active"
 msgstr ""
 
-#: includes/class-pro-edd.php:281 includes/class-pro-pass.php:399 templates/license-edd.php:21
+#: includes/class-pro-edd.php:281 includes/class-pro-pass.php:427 templates/license-edd.php:21
 msgid "Expired"
 msgstr ""
 
@@ -1295,6 +1005,10 @@ msgstr ""
 msgid "Fireworks (needs Canvas Fireworks library)"
 msgstr ""
 
+#: includes/class-pro-module-html-strings.php:76
+msgid "From"
+msgstr ""
+
 #: includes/class-pro-module-html-strings.php:77
 msgid "Guests Only"
 msgstr ""
@@ -1511,6 +1225,10 @@ msgstr ""
 msgid "Visitor Authentication"
 msgstr ""
 
+#: includes/class-pro-module-html-strings.php:135
+msgid "Welcome! Here is your reward"
+msgstr ""
+
 #: includes/class-pro-module-html-strings.php:136
 msgid "Zooming Entrances"
 msgstr ""
@@ -1527,7 +1245,7 @@ msgstr ""
 msgid "email"
 msgstr ""
 
-#: includes/class-pro-module-html-strings.php:140
+#: includes/class-pro-module-html-strings.php:140 templates/builder/elements/elem-29-countdown.php:13
 msgid "https://"
 msgstr ""
 
@@ -1631,61 +1349,74 @@ msgstr ""
 msgid "Visitor authentication, targeting and attribution rules."
 msgstr ""
 
+#: includes/class-pro-module-strings.php:68
+msgid "WooCommerce Cart"
+msgstr ""
+
 #: includes/class-pro-module-strings.php:69
 msgid "Show popups by cart contents and fill live cart values into popup text."
 msgstr ""
 
-#: includes/class-pro-pass.php:77
+#: includes/class-pro-pass.php:78
 msgid "Mailchimp"
 msgstr ""
 
-#: includes/class-pro-pass.php:78
+#: includes/class-pro-pass.php:79
 msgid "Subscribe popup form submissions to Mailchimp audiences with merge fields, groups, tags and double opt-in."
 msgstr ""
 
-#: includes/class-pro-pass.php:83
+#: includes/class-pro-pass.php:84
 msgid "GetResponse"
 msgstr ""
 
-#: includes/class-pro-pass.php:84
+#: includes/class-pro-pass.php:85
 msgid "Add popup form submissions to GetResponse campaigns with custom field mapping."
 msgstr ""
 
-#: includes/class-pro-pass.php:278
+#. translators: %s: comma separated list of add-on names
+#: includes/class-pro-pass.php:135
+msgid "These add-ons are installed but your licence does not cover them, so their settings are locked: %s. Popups that already use them keep working and nothing is lost."
+msgstr ""
+
+#: includes/class-pro-pass.php:136
+msgid "Check your licence"
+msgstr ""
+
+#: includes/class-pro-pass.php:306
 msgid "All Access"
 msgstr ""
 
-#: includes/class-pro-pass.php:393
+#: includes/class-pro-pass.php:421
 msgid "Not installed"
 msgstr ""
 
-#: includes/class-pro-pass.php:402
+#: includes/class-pro-pass.php:430
 msgid "Not in your licence"
 msgstr ""
 
 #. translators: 1: plugin name, 2: minimum version number
-#: includes/class-pro-plugin.php:122
+#: includes/class-pro-plugin.php:125
 msgid "Outdated %1$s: minimum required %2$s"
 msgstr ""
 
 #. translators: 1: plugin name, 2: minimum version number
-#: includes/class-pro-plugin.php:124
+#: includes/class-pro-plugin.php:127
 msgid "Missing %1$s: minimum required %2$s"
 msgstr ""
 
-#: includes/class-pro-plugin.php:129
+#: includes/class-pro-plugin.php:132
 msgid "This plugin is not fully active."
 msgstr ""
 
-#: includes/class-pro-plugin.php:155
+#: includes/class-pro-plugin.php:158
 msgid "ZapPopPop Pro needs the ZapPopPop plugin. Install and activate ZapPopPop first."
 msgstr ""
 
-#: includes/class-pro-plugin.php:159
+#: includes/class-pro-plugin.php:162
 msgid "ZapPopPop Pro needs a newer version of ZapPopPop. Please update ZapPopPop."
 msgstr ""
 
-#: includes/class-pro-plugin.php:169
+#: includes/class-pro-plugin.php:172
 msgid "ZapPopPop Pro is not activated. Pro templates and modules stay locked until you enter your licence key."
 msgstr ""
 
@@ -1705,11 +1436,27 @@ msgstr ""
 msgid "Disposable or temporary email addresses are not permitted. Please use a valid personal or business email."
 msgstr ""
 
-#: includes/ab/class-ajax-campaigns.php:22 includes/stats/class-admin-stats.php:126
+#: includes/class-pro-rest-embed.php:35
+msgid "Missing popup identifier."
+msgstr ""
+
+#: includes/class-pro-rest-embed.php:40 includes/class-pro-rest-embed.php:48 includes/class-pro-rest-embed.php:55
+msgid "Popup not found or inactive."
+msgstr ""
+
+#: includes/class-pro-rest-embed.php:60
+msgid "Popup configuration data corrupted."
+msgstr ""
+
+#: includes/class-pro-rest-embed.php:66
+msgid "This popup needs a module that is not installed."
+msgstr ""
+
+#: includes/ab/class-ajax-campaigns.php:22 includes/ai/class-pro-ai.php:204 includes/stats/class-admin-stats.php:126
 msgid "Unauthorized action."
 msgstr ""
 
-#: includes/ab/class-ajax-campaigns.php:26 includes/stats/class-admin-stats.php:130
+#: includes/ab/class-ajax-campaigns.php:26 includes/ai/class-pro-ai.php:205 includes/library/class-pro-library-client.php:369 includes/stats/class-admin-stats.php:130
 msgid "Security check failed. Please refresh the page."
 msgstr ""
 
@@ -1785,6 +1532,191 @@ msgstr ""
 msgid "A/B Experiments"
 msgstr ""
 
+#: includes/ai/class-pro-ai.php:45 includes/ai/class-pro-ai.php:68 includes/ai/class-pro-ai.php:214
+msgid "Describe the popup you want first."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:46 includes/ai/class-pro-ai.php:69
+msgid "Designing your popup... this can take up to a minute."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:47 includes/ai/class-pro-ai.php:70
+msgid "Draft popup created."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:48 includes/ai/class-pro-ai.php:72
+msgid "Left for you to check"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:49 includes/ai/class-pro-ai.php:73
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:50 includes/ai/class-pro-ai.php:74
+msgid "Popup preview"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:51 includes/ai/class-pro-ai.php:75 includes/ai/class-pro-ai.php:227
+msgid "Describe what to change first."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:52 includes/ai/class-pro-ai.php:76
+msgid "Generate a popup first."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:53
+msgid "Open the new popup in the builder? Unsaved changes on this canvas will be lost."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:54 includes/ai/class-pro-ai.php:77
+msgid "Remove this change"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:71 includes/ai/class-pro-ai.php:168
+msgid "Open in builder"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:87 includes/ai/class-pro-ai.php:133
+msgid "Generate with AI"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:87 includes/ai/class-pro-ai.php:133
+msgid "PRO"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:89
+msgid "Generate with AI is part of ZapPopPop Pro. Activate your licence to turn a plain-language brief into a draft popup using your own AI key."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:90
+msgid "Open licence page"
+msgstr ""
+
+#. translators: %s: URL of the AI & MCP settings page
+#: includes/ai/class-pro-ai.php:92
+msgid "Describe the popup in your own words. It uses the AI platform and key saved on the <a href=\"%s\">AI & MCP page</a>, creates an inactive draft, and checks the layout for overlaps before saving. Usage is billed to your own AI account."
+msgstr ""
+
+#. translators: %s: URL of the AI & MCP settings page
+#: includes/ai/class-pro-ai.php:93 includes/ai/class-pro-ai.php:139
+msgid "Example: A 300x600 sneaker drop popup with a countdown, one email field and a neon green button on a black background."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:95 includes/ai/class-pro-ai.php:141
+msgid "Size"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:97 includes/ai/class-pro-ai.php:143
+msgid "Let the AI choose"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:103 includes/ai/class-pro-ai.php:149
+msgid "Generate draft popup"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:107 includes/ai/class-pro-ai.php:153
+msgid "Want changes?"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:108 includes/ai/class-pro-ai.php:154
+msgid "Changes so far"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:109 includes/ai/class-pro-ai.php:155
+msgid "Removed changes will be undone the next time you click Apply changes."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:110 includes/ai/class-pro-ai.php:156
+msgid "Example: make the button bigger and use a darker background."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:112 includes/ai/class-pro-ai.php:158
+msgid "Apply changes"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:113 includes/ai/class-pro-ai.php:159
+msgid "Try another design"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:115 includes/ai/class-pro-ai.php:161
+msgid "Each result is saved as its own inactive draft, so earlier versions stay in your popups list."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:134 includes/ai/class-pro-ai.php:167 includes/library/class-pro-library-client.php:357 templates/ab/modal-create.php:13
+msgid "Close"
+msgstr ""
+
+#. translators: %s: URL of the AI & MCP settings page
+#: includes/ai/class-pro-ai.php:137
+msgid "Describe the popup in your own words. It uses the AI platform and key saved on the <a href=\"%s\" target=\"_blank\" rel=\"noopener\">AI & MCP page</a>, creates an inactive draft, and checks the layout for overlaps before saving. Usage is billed to your own AI account."
+msgstr ""
+
+#. translators: %s: URL of the AI & MCP settings page
+#: includes/ai/class-pro-ai.php:138
+msgid "Describe your popup"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:166
+msgid "AI requests you made in the last hour. Change the limit on the AI & MCP page."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:166
+msgid "Requests this hour:"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:206
+msgid "A ZapPopPop Pro licence is required."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:207
+msgid "AI access is switched off on the AI & MCP page."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:219
+msgid "The earlier design is missing. Generate a popup first."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:265
+msgid "The AI reply was not a usable popup design."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:305
+msgid "Hourly AI request limit reached. Raise it on the AI & MCP page or try later."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:332
+msgid "Could not reach the AI service."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:336
+msgid "The AI service rejected the API key."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:337
+msgid "The AI service is rate limiting this key or the account is out of credit."
+msgstr ""
+
+#. translators: 1: HTTP status code
+#: includes/ai/class-pro-ai.php:344
+msgid "The AI service returned an error (%1$d)."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:372
+msgid "The reply hit the token limit. Raise \"Maximum tokens per popup\" on the AI & MCP page."
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:373
+msgid "The AI service returned an empty reply."
+msgstr ""
+
+#: includes/elements/class-pro-element-countdown.php:14
+msgid "Countdown Timer"
+msgstr ""
+
+#: includes/elements/class-pro-element-countdown.php:41 templates/builder/elements/elem-29-countdown.php:14
+msgid "Offer ended"
+msgstr ""
+
 #: includes/elements/class-pro-element-imageselect.php:14
 msgid "Image Select"
 msgstr ""
@@ -1797,12 +1729,113 @@ msgstr ""
 msgid "Star Rating"
 msgstr ""
 
+#: includes/elements/class-pro-element-scratch.php:14
+msgid "Scratch Card"
+msgstr ""
+
+#: includes/elements/class-pro-element-scratch.php:36
+msgid "YOU WON 25% OFF!"
+msgstr ""
+
+#: includes/elements/class-pro-element-scratch.php:39 templates/builder/elements/elem-28-scratch.php:8
+msgid "SCRATCH HERE"
+msgstr ""
+
 #: includes/elements/class-pro-element-tile.php:14
 msgid "Tile Select"
 msgstr ""
 
-#: includes/elements/class-pro-elements.php:144
+#: includes/elements/class-pro-element-wheel.php:15
+msgid "Spin Wheel"
+msgstr ""
+
+#: includes/elements/class-pro-element-wheel.php:38 templates/builder/elements/elem-27-wheel.php:10
+msgid "SPIN"
+msgstr ""
+
+#: includes/elements/class-pro-element-wheel.php:39 templates/builder/elements/elem-27-wheel.php:13
+msgid "Congratulations! You won {prize}!"
+msgstr ""
+
+#: includes/elements/class-pro-elements.php:181
 msgid "Rating Data"
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:321 includes/library/class-pro-library-client.php:354
+msgid "Download"
+msgstr ""
+
+#. translators: 1: number of store templates, 2: how long ago the list was updated, such as "5 minutes"
+#: includes/library/class-pro-library-client.php:329
+msgid "Store: %1$d templates, updated %2$s ago."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:331
+msgid "Store templates are not available right now."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:335 includes/library/class-pro-library-client.php:355
+msgid "Refresh"
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:352
+msgid "Downloading…"
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:353
+msgid "Refreshing…"
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:356
+msgid "The request failed. Please try again."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:366
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:376
+msgid "Please wait a few seconds before refreshing again."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:384
+msgid "The store could not be reached. Showing the last known list."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:384
+msgid "The store could not be reached."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:392
+msgid "Activate your ZapPopPop Pro licence to download store templates."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:397
+msgid "This template is not in the store list. Press Refresh and try again."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:403
+msgid "The store address or licence key is missing."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:411
+msgid "The store did not accept the download request."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:421
+msgid "The store answered with an unexpected download link."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:430
+msgid "Could not create a temporary file."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:437
+msgid "The download was incomplete or did not match the store list. Nothing was added."
+msgstr ""
+
+#: includes/library/class-pro-library-client.php:446
+msgid "The template importer is not available."
 msgstr ""
 
 #: includes/modules/class-zappoppop-addon-downloads.php:28
@@ -1867,6 +1900,10 @@ msgstr ""
 
 #: includes/stats/class-admin-stats.php:93 templates/stats/kpi-summary.php:23
 msgid "Conversion Rate"
+msgstr ""
+
+#: includes/stats/class-admin-stats.php:94 templates/license-edd.php:73 templates/ab/table.php:24
+msgid "Status"
 msgstr ""
 
 #: includes/stats/class-admin-stats.php:163
@@ -2226,10 +2263,6 @@ msgstr ""
 msgid "Create A/B Split Testing Experiment"
 msgstr ""
 
-#: templates/ab/modal-create.php:13
-msgid "Close"
-msgstr ""
-
 #: templates/ab/modal-create.php:17
 msgid "Campaign Title"
 msgstr ""
@@ -2361,6 +2394,10 @@ msgstr ""
 msgid "Click to copy shortcode"
 msgstr ""
 
+#: templates/ab/toolbar.php:7
+msgid "All"
+msgstr ""
+
 #: templates/ab/toolbar.php:26
 msgid "Search campaigns:"
 msgstr ""
@@ -2407,6 +2444,30 @@ msgstr ""
 
 #: templates/builder/ribbon-tools.php:12
 msgid "Rating"
+msgstr ""
+
+#: templates/builder/ribbon-tools.php:15
+msgid "27. Spin Wheel (wheel)"
+msgstr ""
+
+#: templates/builder/ribbon-tools.php:15
+msgid "Wheel"
+msgstr ""
+
+#: templates/builder/ribbon-tools.php:18
+msgid "28. Scratch Card (scratch)"
+msgstr ""
+
+#: templates/builder/ribbon-tools.php:18
+msgid "Scratch"
+msgstr ""
+
+#: templates/builder/ribbon-tools.php:21
+msgid "29. Countdown Timer (countdown)"
+msgstr ""
+
+#: templates/builder/ribbon-tools.php:21
+msgid "Timer"
 msgstr ""
 
 #: templates/builder/elements/elem-08-progress.php:6
@@ -2571,6 +2632,166 @@ msgstr ""
 
 #: templates/builder/elements/elem-25-rating.php:42
 msgid "FIELD NAME / TOKEN"
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:6
+msgid "Spin Wheel Settings"
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:7
+msgid "PRIZE SLICES (COMMA OR LINE SEPARATED, OPTIONAL |WEIGHT)"
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:7
+msgid "10% OFF, FREE SHIPPING|2, TRY AGAIN|0"
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:7
+msgid "Up to 12 slices. A weight after | sets the chance (0 = never lands)."
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:8
+msgid "SLICE COLORS (HEX, COMMA SEPARATED, OPTIONAL)"
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:8
+msgid "#f43f5e, #f59e0b, #10b981"
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:10
+msgid "SPIN BUTTON LABEL"
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:11
+msgid "SPIN TIME (2-10 SEC)"
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:13
+msgid "WIN MESSAGE ({prize} = RESULT)"
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:15
+msgid "SLICE TEXT COLOR"
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:16
+msgid "POINTER COLOR"
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:19
+msgid "BUTTON BACKGROUND"
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:20
+msgid "BUTTON TEXT COLOR"
+msgstr ""
+
+#: templates/builder/elements/elem-27-wheel.php:22
+msgid "Allow one spin only"
+msgstr ""
+
+#: templates/builder/elements/elem-28-scratch.php:6
+msgid "Scratch Card Settings"
+msgstr ""
+
+#: templates/builder/elements/elem-28-scratch.php:7
+msgid "SECRET WINNING / REVEAL TEXT"
+msgstr ""
+
+#: templates/builder/elements/elem-28-scratch.php:7
+msgid "YOU WON 25% OFF! CODE: WIN25"
+msgstr ""
+
+#: templates/builder/elements/elem-28-scratch.php:8
+msgid "TEXT ON THE FOIL"
+msgstr ""
+
+#: templates/builder/elements/elem-28-scratch.php:10
+msgid "FOIL COVER COLOR"
+msgstr ""
+
+#: templates/builder/elements/elem-28-scratch.php:11
+msgid "PRIZE TEXT COLOR"
+msgstr ""
+
+#: templates/builder/elements/elem-28-scratch.php:14
+msgid "REVEAL AT % CLEARED"
+msgstr ""
+
+#: templates/builder/elements/elem-28-scratch.php:15
+msgid "BRUSH SIZE"
+msgstr ""
+
+#: templates/builder/elements/elem-28-scratch.php:17
+msgid "Clear the foil automatically once revealed"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:6
+msgid "Countdown Timer Settings"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:8
+msgid "DURATION (SECONDS)"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:9
+msgid "FORMAT"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:9
+msgid "MM:SS:FF"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:9
+msgid "HH:MM:SS"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:9
+msgid "Days HH:MM:SS"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:11
+msgid "LABEL BEFORE THE TIMER"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:11
+msgid "e.g. Offer ends in"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:12
+msgid "WHEN THE TIMER ENDS"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:12
+msgid "Stay at 00:00"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:12
+msgid "Show a message"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:12
+msgid "Close popup"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:12
+msgid "Redirect to URL"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:13
+msgid "REDIRECT URL"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:14
+msgid "MESSAGE WHEN ENDED"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:15
+msgid "Show clock icon"
+msgstr ""
+
+#: templates/builder/elements/elem-29-countdown.php:16
+msgid "Keep remaining time across page loads"
 msgstr ""
 
 #: templates/stats/chart.php:27

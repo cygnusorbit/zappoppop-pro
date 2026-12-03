@@ -109,7 +109,27 @@ $page_links = paginate_links([
                         <?php ob_start(); ?><td class="<?php echo esc_attr($cc('status')); ?>" style="text-align:center;">
                             <span class="badge" style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:11px;font-weight:600;<?php echo esc_attr( $st_style ); ?>"><?php echo esc_html(ucfirst($p->status)); ?></span>
                         </td><?php $zappoppop_cells['status'] = ob_get_clean(); ?>
-                        <?php foreach ($order as $zappoppop_k) { echo isset($zappoppop_cells[$zappoppop_k]) ? $zappoppop_cells[$zappoppop_k] : ''; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- cells are escaped where built ?>
+                        <?php
+                        $zappoppop_cell_html = array(
+                            'td'     => array('class' => array(), 'style' => array()),
+                            'span'   => array('class' => array(), 'style' => array(), 'data-uid' => array()),
+                            'strong' => array('style' => array()),
+                            'a'      => array('href' => array(), 'style' => array()),
+                            'div'    => array('style' => array()),
+                            'code'   => array(),
+                            'small'  => array(),
+                            'input'  => array('type' => array(), 'class' => array(), 'value' => array(), 'aria-label' => array(), 'title' => array()),
+                            'button' => array('type' => array(), 'class' => array(), 'title' => array(), 'hidden' => true),
+                        );
+                        $zappoppop_cell_css = function ($css) {
+                            return array_merge((array) $css, array('display', 'gap', 'align-items', 'overflow', 'width', 'height', 'border-radius', 'margin-top', 'padding', 'background', 'color', 'font-size', 'font-weight', 'text-align', 'text-decoration'));
+                        };
+                        add_filter('safe_style_css', $zappoppop_cell_css);
+                        foreach ($order as $zappoppop_k) {
+                            echo wp_kses(isset($zappoppop_cells[$zappoppop_k]) ? $zappoppop_cells[$zappoppop_k] : '', $zappoppop_cell_html);
+                        }
+                        remove_filter('safe_style_css', $zappoppop_cell_css);
+                        ?>
                     </tr>
                 <?php endforeach; ?>
             <?php endif; ?>

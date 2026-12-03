@@ -33,7 +33,7 @@ foreach ($ab_col_defs as $ab_col_class => $ab_col_label) {
     <?php include ZAPPOPPOP_PRO_PATH . 'templates/ab/toolbar.php'; ?>
     <?php $ab_pos = 'top'; include ZAPPOPPOP_PRO_PATH . 'templates/ab/pagination.php'; ?>
     <table class="wp-list-table widefat fixed striped table-view-list" id="zappoppop-ab-table">
-        <thead><tr><?php echo $ab_cols; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_attr()/esc_html() above ?></tr></thead>
+        <thead><tr><?php echo wp_kses($ab_cols, array('th' => array('scope' => array(), 'class' => array()))); ?></tr></thead>
         <tbody>
             <?php if (empty($campaigns)) : ?>
                 <tr class="no-items">
@@ -116,7 +116,7 @@ foreach ($ab_col_defs as $ab_col_class => $ab_col_label) {
                 <?php endforeach; ?>
             <?php endif; ?>
         </tbody>
-        <tfoot><tr><?php echo $ab_cols; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_attr()/esc_html() above ?></tr></tfoot>
+        <tfoot><tr><?php echo wp_kses($ab_cols, array('th' => array('scope' => array(), 'class' => array()))); ?></tr></tfoot>
     </table>
     <?php $ab_pos = 'bottom'; include ZAPPOPPOP_PRO_PATH . 'templates/ab/pagination.php'; ?>
 </div>

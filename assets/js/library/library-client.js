@@ -21,24 +21,6 @@
         $('html, body').animate({ scrollTop: 0 }, 150);
     }
 
-    /* Preview: the catalog thumbnail in a light box (no package is downloaded). */
-    $(document).on('click', '.zpp-lib-store-preview', function () {
-        var src = $(this).attr('data-image') || '';
-        if (!src) { return; }
-        $('.zpp-lib-lightbox').remove();
-        var $box = $('<div class="zpp-lib-lightbox" role="dialog" aria-modal="true"><div class="zpp-lib-lightbox-in"><button type="button" class="button zpp-lib-lightbox-x"></button><img alt=""></div></div>');
-        $box.find('img').attr('src', src);
-        $box.find('.zpp-lib-lightbox-x').text(T.close || 'Close');
-        $('body').append($box);
-        $box.find('.zpp-lib-lightbox-x').trigger('focus');
-    });
-    $(document).on('click', '.zpp-lib-lightbox', function (e) {
-        if (e.target === this || $(e.target).hasClass('zpp-lib-lightbox-x')) { $(this).remove(); }
-    });
-    $(document).on('keydown', function (e) {
-        if (e.key === 'Escape' || e.keyCode === 27) { $('.zpp-lib-lightbox').remove(); }
-    });
-
     /* Download: store -> My Templates. */
     $(document).on('click', '.zpp-lib-store-dl', function () {
         var $b = $(this);

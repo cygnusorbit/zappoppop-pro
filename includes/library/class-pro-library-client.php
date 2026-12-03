@@ -27,8 +27,10 @@ class ZapPopPop_Pro_Library_Client {
 
     public static function boot() {
         add_filter('zappoppop_library_cards', array(__CLASS__, 'cards'));
+        add_filter('zappoppop_library_locked_ids', array(__CLASS__, 'locked_ids')); /* store downloads: no Download / Edit */
+        add_filter('zappoppop_template_requires', array(__CLASS__, 'template_requires'), 10, 2); /* ZPP_REQUIRES */
         add_action('zappoppop_library_card_actions', array(__CLASS__, 'actions'));
-        add_action('zappoppop_library_toolbar', array(__CLASS__, 'toolbar'));
+        add_action('zappoppop_library_pager_actions', array(__CLASS__, 'toolbar')); /* beside "Showing x-y of N" */
         if (is_admin()) {
             add_action('admin_enqueue_scripts', array(__CLASS__, 'assets'), 31);
             add_action('wp_ajax_zappoppop_pro_lib_refresh', array(__CLASS__, 'ajax_refresh'));
@@ -125,6 +127,7 @@ class ZapPopPop_Pro_Library_Client {
                 'height'      => isset($t['height']) ? max(100, min(4000, (int) $t['height'])) : 400,
                 'total'       => isset($t['total']) ? max(0, min(60, (int) $t['total'])) : 0,
                 'added'       => $added,
+                'requires'    => (isset($t['requires']) && $t['requires'] === 'core') ? 'core' : 'pro', /* ZPP_REQUIRES */
             );
         }
         return array(
@@ -228,10 +231,81 @@ class ZapPopPop_Pro_Library_Client {
                 'elements_total' => $t['total'],
                 'added'          => $t['added'],
                 'tier'           => 'pro',
+                'badge'          => class_exists('ZapPopPop_Library_Presets') ? ZapPopPop_Library_Presets::badge((isset($t['requires']) && $t['requires'] === 'core') ? 'core' : 'pro') : null, /* ZPP_REQUIRES: PRO = needs Pro to run, CORE = runs on the free plugin */
                 'remote_data'    => array('slug' => $t['slug'], 'version' => $t['version'], 'locked' => $lock ? 1 : 0),
             );
         }
         return $cards;
+    }
+
+    /** ZPP_REQUIRES: popup settings that only Pro provides (Pro's own modules and add-on modules). */
+    protected static function pro_setting_keys() {
+        $keys = array('logic_math', 'payments', 'video', 'quiz', 'frequency', 'custom_code', 'webhooks', 'woocommerce', 'downloads', 'sms', 'mailchimp', 'getresponse');
+        if (class_exists('ZapPopPop_Pro_Modules')) {
+            $keys = array_merge($keys, array_keys(ZapPopPop_Pro_Modules::registry()));
+        }
+        return array_values(array_unique($keys));
+    }
+
+    /** A settings value counts as used when it holds something other than defaults (an enable flag wins when present). */
+    protected static function setting_used($v) {
+        if (is_object($v)) {
+            $v = (array) $v;
+        }
+        if (is_array($v)) {
+            foreach (array('enable', 'enabled', 'on') as $f) {
+                if (array_key_exists($f, $v)) {
+                    return !empty($v[$f]) && $v[$f] !== '0' && $v[$f] !== 'false';
+                }
+            }
+            foreach ($v as $x) {
+                if (self::setting_used($x)) {
+                    return true;
+                }
+            }
+            return false;
+        }
+        return !empty($v) && $v !== '0' && $v !== 'false';
+    }
+
+    /** Filter zappoppop_template_requires: "pro" when the popup uses a Pro element or a Pro popup-settings module. */
+    public static function template_requires($r, $data) {
+        if ($r === 'pro' || !is_object($data)) {
+            return $r;
+        }
+        $types = class_exists('ZapPopPop_Pro_Elements') ? array_keys(ZapPopPop_Pro_Elements::classes()) : array();
+        $canv  = isset($data->canvases) ? $data->canvases : (isset($data->screens) ? $data->screens : null);
+        if ($types && (is_object($canv) || is_array($canv))) {
+            foreach ((array) $canv as $list) {
+                foreach ((array) $list as $el) {
+                    $t = is_object($el) ? (isset($el->type) ? $el->type : '') : (is_array($el) && isset($el['type']) ? $el['type'] : '');
+                    if (is_string($t) && in_array($t, $types, true)) {
+                        return 'pro';
+                    }
+                }
+            }
+        }
+        $set = (isset($data->settings) && is_object($data->settings)) ? (array) $data->settings : array();
+        foreach (self::pro_setting_keys() as $k) {
+            if (array_key_exists($k, $set) && self::setting_used($set[$k])) {
+                return 'pro';
+            }
+        }
+        return $r;
+    }
+
+    /** My Templates ids that came from the store (their Download and Edit buttons are hidden). */
+    public static function locked_ids($ids) {
+        $ids = is_array($ids) ? $ids : array();
+        $got = get_option(self::GOT, array());
+        if (is_array($got)) {
+            foreach ($got as $g) {
+                if (is_array($g) && !empty($g['id']) && is_string($g['id'])) {
+                    $ids[] = $g['id'];
+                }
+            }
+        }
+        return $ids;
     }
 
     /** Buttons on a store card. Other companions' cards are left alone. */
@@ -241,7 +315,6 @@ class ZapPopPop_Pro_Library_Client {
         }
         $slug = sanitize_key($tpl['remote_data']['slug']);
         ?>
-        <button type="button" class="button button-small zpp-lib-store-preview" data-image="<?php echo esc_url($tpl['image']); ?>" data-title="<?php echo esc_attr($tpl['title']); ?>"><?php esc_html_e('Preview', 'zappoppop-pro'); ?></button>
         <?php if (!empty($tpl['remote_data']['locked'])) : ?>
             <a class="button button-small button-primary" href="<?php echo esc_url(ZapPopPop_Pro_License::activate_url()); ?>"><?php esc_html_e('Activate licence', 'zappoppop-pro'); ?></a>
         <?php else : ?>
@@ -259,8 +332,8 @@ class ZapPopPop_Pro_Library_Client {
         }
         ?>
         <span class="zpp-lib-store-bar">
-            <span id="zpp-lib-store-status" class="zpp-lib-store-status"><?php echo esc_html($label); ?></span>
             <button type="button" id="zpp-lib-store-refresh" class="button button-small"><?php esc_html_e('Refresh', 'zappoppop-pro'); ?></button>
+            <span id="zpp-lib-store-status" class="zpp-lib-store-status"><?php echo esc_html($label); ?></span>
         </span>
         <?php
     }

@@ -83,6 +83,62 @@
             "name": "OAuth Sign-in",
             "description": "OAuth Sign-in for ZapPopPop Pro: lets Claude and ChatGPT connect to the AI & MCP endpoint without sharing an application password.",
             "icon": "dashicons-admin-network"
+        },
+        {
+            "slug": "zappoppop-brevo",
+            "const": "ZAPPOPPOP_PRO_EDD_ID_BREVO",
+            "name": "Brevo",
+            "description": "Subscribe popup form submissions to Brevo lists with attribute mapping and conditional logic.",
+            "icon": "dashicons-email-alt"
+        },
+        {
+            "slug": "zappoppop-mailerlite",
+            "const": "ZAPPOPPOP_PRO_EDD_ID_MAILERLITE",
+            "name": "MailerLite",
+            "description": "Add popup form submissions to MailerLite groups with custom field mapping and conditional logic.",
+            "icon": "dashicons-email-alt"
+        },
+        {
+            "slug": "zappoppop-kit",
+            "const": "ZAPPOPPOP_PRO_EDD_ID_KIT",
+            "name": "Kit",
+            "description": "Add popup form submissions to Kit (formerly ConvertKit) forms with custom field mapping and conditional logic.",
+            "icon": "dashicons-email-alt"
+        },
+        {
+            "slug": "zappoppop-activecampaign",
+            "const": "ZAPPOPPOP_PRO_EDD_ID_ACTIVECAMPAIGN",
+            "name": "ActiveCampaign",
+            "description": "Add popup form submissions to ActiveCampaign lists with custom field mapping and conditional logic.",
+            "icon": "dashicons-email-alt"
+        },
+        {
+            "slug": "zappoppop-klaviyo",
+            "const": "ZAPPOPPOP_PRO_EDD_ID_KLAVIYO",
+            "name": "Klaviyo",
+            "description": "Subscribe popup form submissions to Klaviyo lists with profile property mapping and conditional logic.",
+            "icon": "dashicons-email-alt"
+        },
+        {
+            "slug": "zappoppop-aweber",
+            "const": "ZAPPOPPOP_PRO_EDD_ID_AWEBER",
+            "name": "AWeber",
+            "description": "Send popup form submissions to an AWeber list through its sign-up form address, with custom field mapping and conditional logic.",
+            "icon": "dashicons-email-alt"
+        },
+        {
+            "slug": "zappoppop-mailpoet",
+            "const": "ZAPPOPPOP_PRO_EDD_ID_MAILPOET",
+            "name": "MailPoet",
+            "description": "Add popup form submissions to MailPoet lists on this site, with custom field mapping and conditional logic.",
+            "icon": "dashicons-email-alt"
+        },
+        {
+            "slug": "zappoppop-fluentcrm",
+            "const": "ZAPPOPPOP_PRO_EDD_ID_FLUENTCRM",
+            "name": "FluentCRM",
+            "description": "Add popup form submissions to FluentCRM lists on this site, with custom field mapping and conditional logic.",
+            "icon": "dashicons-email-alt"
         }
     ]
 }

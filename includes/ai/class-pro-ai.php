@@ -15,7 +15,7 @@ class ZapPopPop_Pro_Ai {
 
     public static function boot() {
         if (!class_exists('ZapPopPop_Ai_Providers') || !class_exists('ZapPopPop_Ai_Spec')) { return; }
-        add_action('zappoppop_library_ai_slot', array(__CLASS__, 'render')); /* ZPP_PRO_AI_LIB */
+        add_action('admin_footer', array(__CLASS__, 'render_library_modal')); /* ZPP_LIB_AI_BTN: Library top-bar button opens the Builder dialog */
         add_filter('zappoppop_builder_ai_unlocked', array(__CLASS__, 'builder_unlocked')); /* ZPP_PRO_AI_BLD */
         add_action('zappoppop_builder_modals_end', array(__CLASS__, 'render_builder_modal'));
         if (is_admin()) {
@@ -34,8 +34,12 @@ class ZapPopPop_Pro_Ai {
         return $page === 'zappoppop-builder';
     }
 
+    public static function render_library_modal() {
+        if (self::is_page()) { self::render_builder_modal(); }
+    }
+
     public static function builder_assets() {
-        if (!self::is_builder() || !ZapPopPop_Pro_Gate::unlocked() || !current_user_can('manage_options')) { return; }
+        if (!(self::is_builder() || self::is_page()) || !ZapPopPop_Pro_Gate::unlocked() || !current_user_can('manage_options')) { return; }
         wp_enqueue_style('zappoppop-pro-ai-builder-css', ZAPPOPPOP_PRO_URL . 'assets/css/ai/ai-builder.css', array(), ZAPPOPPOP_PRO_VERSION);
         wp_enqueue_script('zappoppop-pro-ai-builder-js', ZAPPOPPOP_PRO_URL . 'assets/js/ai/ai-builder.js', array('jquery'), ZAPPOPPOP_PRO_VERSION, true);
         wp_localize_script('zappoppop-pro-ai-builder-js', 'zappoppopProAiB', array(
@@ -50,15 +54,15 @@ class ZapPopPop_Pro_Ai {
                 'preview'     => __('Popup preview', 'zappoppop-pro'),
                 'emptyChange' => __('Describe what to change first.', 'zappoppop-pro'),
                 'nospec'      => __('Generate a popup first.', 'zappoppop-pro'),
-                'leave'       => __('Open the new popup in the builder? Unsaved changes on this canvas will be lost.', 'zappoppop-pro'),
+                'leave'       => self::is_page() ? __('Open the new popup in the builder?', 'zappoppop-pro') : __('Open the new popup in the builder? Unsaved changes on this canvas will be lost.', 'zappoppop-pro'),
                 'removeChange' => __('Remove this change', 'zappoppop-pro'),
             ),
         ));
     }
 
     public static function assets() {
-        if (self::is_builder()) { self::builder_assets(); return; }
-        if (!self::is_page() || !ZapPopPop_Pro_Gate::unlocked()) { return; }
+        if (self::is_builder() || self::is_page()) { self::builder_assets(); }
+        return;
         wp_add_inline_style('zappoppop-library-css', '#zpp-pro-ai-brief{width:100%;box-sizing:border-box}#zpp-pro-ai .zpp-ai-label{display:inline-block;margin:0 8px 0 0}#zpp-pro-ai .zpp-ai-result:empty{display:none}#zpp-pro-ai .zpp-ai-result{border-left:4px solid #c3c4c7;padding:10px 14px;background:#f6f7f7}#zpp-pro-ai .zpp-ai-result.is-ok{border-color:#00a32a;background:#f0f8f2}#zpp-pro-ai .zpp-ai-result.is-warn{border-color:#dba617;background:#fcf9e8}#zpp-pro-ai .zpp-ai-result.is-error{border-color:#d63638;background:#fcf0f1}#zpp-pro-ai .zpp-ai-warn span{display:block;font-weight:700;margin:8px 0 4px}#zpp-pro-ai .zpp-ai-warn ul{margin:0 0 0 18px;list-style:disc}#zpp-pro-ai .zpp-ai-result p{margin:10px 0 0}#zpp-pro-ai .zpp-ai-prev{margin:12px 0 0}#zpp-pro-ai .zpp-ai-prev iframe{display:block;width:100%;border:1px solid #dcdcde;border-radius:3px;background:#f1f5f9}#zpp-pro-ai .zpp-ai-refine{margin:14px 0 0}#zpp-pro-ai .zpp-ai-refine[hidden]{display:none}#zpp-pro-ai #zpp-pro-ai-change{width:100%;box-sizing:border-box}#zpp-pro-ai .zpp-ai-hist{list-style:none;margin:6px 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px}#zpp-pro-ai .zpp-ai-hist[hidden],#zpp-pro-ai .zpp-ai-hist-note[hidden]{display:none}#zpp-pro-ai .zpp-ai-hist li{display:inline-flex;align-items:center;gap:6px;margin:0;font-size:12px;line-height:1.4;color:#1d2327}#zpp-pro-ai .zpp-ai-hist li:before{content:"\\2022";color:#2271b1;font-weight:700}#zpp-pro-ai .zpp-ai-hist li span{overflow-wrap:anywhere}#zpp-pro-ai .zpp-ai-hist-x{margin:0;padding:0 2px;border:0;background:transparent;box-shadow:none;color:#787c82;font-size:16px;line-height:1;cursor:pointer}#zpp-pro-ai .zpp-ai-hist-x:hover,#zpp-pro-ai .zpp-ai-hist-x:focus{color:#d63638;outline:none}#zpp-pro-ai .zpp-ai-hist-x[disabled]{opacity:.4;cursor:not-allowed}');
         wp_enqueue_script('zappoppop-pro-ai-js', ZAPPOPPOP_PRO_URL . 'assets/js/ai/ai.js', array('jquery'), ZAPPOPPOP_PRO_VERSION, true);
         wp_localize_script('zappoppop-pro-ai-js', 'zappoppopProAi', array(
