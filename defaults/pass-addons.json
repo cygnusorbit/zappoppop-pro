@@ -139,6 +139,13 @@
             "name": "FluentCRM",
             "description": "Add popup form submissions to FluentCRM lists on this site, with custom field mapping and conditional logic.",
             "icon": "dashicons-email-alt"
+        },
+        {
+            "slug": "zappoppop-googlesheets",
+            "const": "ZAPPOPPOP_PRO_EDD_ID_GOOGLESHEETS",
+            "name": "Google Sheets",
+            "description": "Add a row to a Google Sheet for every popup form submission, with column mapping, conditional logic and automatic retries.",
+            "icon": "dashicons-media-spreadsheet"
         }
     ]
 }
