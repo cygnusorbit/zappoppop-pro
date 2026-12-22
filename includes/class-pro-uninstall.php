@@ -19,6 +19,8 @@ class ZapPopPop_Pro_Uninstall {
         delete_site_transient('zappoppop_pro_update_cache');
         delete_site_transient('zappoppop_pro_edd_update');
         delete_site_option('zappoppop_pro_edd_license');
+        delete_site_option('zappoppop_pro_keylion_addons');
+        delete_option('keylion_sdk_' . md5(ZAPPOPPOP_PRO_BASENAME));
         delete_site_option('zappoppop_pro_edd_products');
         if (class_exists('ZapPopPop_Pro_Pass')) {
             ZapPopPop_Pro_Pass::clear_cache();

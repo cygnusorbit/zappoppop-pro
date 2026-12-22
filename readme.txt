@@ -5,7 +5,7 @@ Tags: popup, modal, popup builder, optin, lead generation
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.19
+Stable tag: 1.0.20
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -48,6 +48,7 @@ Standard popups created with core elements continue to function normally. Pro el
 
 ZapPopPop Pro communicates with external services only when the site administrator enables matching features in the core plugin:
 
+* **KeyLion licence server (1hotdesigns.com)** - used when you activate, check or deactivate your licence key, when an active licence is checked periodically, and when updates or add-on downloads are looked up. Sends the licence key, activation token, site address, product ID and plugin version to https://1hotdesigns.com/wp-json/keylion/v1/ (the site name is also sent on activation). Website: https://1hotdesigns.com
 * **Geolocation (ipapi.co / ip-api.com)** - used only when country targeting is enabled with a remote provider. Sends the visitor IP address to resolve a country code. ipapi.co: https://ipapi.co/privacy/ - ip-api.com: https://ip-api.com/docs/legal
 * **Google reCAPTCHA** - used only when reCAPTCHA is enabled on a form. Sends the reCAPTCHA token and visitor IP to https://www.google.com/recaptcha/api/siteverify. Terms: https://policies.google.com/terms - Privacy: https://policies.google.com/privacy
 * **Twilio** - used only when SMS alerts are enabled. Sends alert text and configured numbers to https://api.twilio.com. Terms: https://www.twilio.com/legal/tos - Privacy: https://www.twilio.com/legal/privacy
@@ -63,6 +64,9 @@ ZapPopPop Pro communicates with external services only when the site administrat
 * expr-eval 2.0.2 - MIT - https://github.com/silentmatt/expr-eval (bundled in `assets/lib/`).
 
 == Changelog ==
+
+= 1.0.20 =
+* Change: Licensing, updates and add-on downloads for ZapPopPop Pro now run through KeyLion on 1hotdesigns.com. Enter your new licence key under ZapPopPop > License.
 
 = 1.0.19 =
 * New: Google Sheets add-on (separate plugin, included in the All Access Pass): add a row to a Google Sheet for every form submission. It is listed on the Extend page and covered by your licence.

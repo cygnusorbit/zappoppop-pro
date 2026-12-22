@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ZapPopPop Pro 1.0.17\n"
+"Project-Id-Version: ZapPopPop Pro 1.0.20\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zappoppop-pro\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-30T13:34:53+00:00\n"
+"POT-Creation-Date: 2026-12-22T14:46:43+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: scripts/make-pot.py\n"
 "X-Domain: zappoppop-pro\n"
@@ -37,6 +37,55 @@ msgstr ""
 #. Author URI of the plugin
 #: zappoppop-pro.php
 msgid ""
+msgstr ""
+
+#: .patch-backups/keylion-addons-20261222-082324/includes/class-pro-pass.php:79 includes/class-pro-pass.php:79
+msgid "Mailchimp"
+msgstr ""
+
+#: .patch-backups/keylion-addons-20261222-082324/includes/class-pro-pass.php:80 includes/class-pro-pass.php:80
+msgid "Subscribe popup form submissions to Mailchimp audiences with merge fields, groups, tags and double opt-in."
+msgstr ""
+
+#: .patch-backups/keylion-addons-20261222-082324/includes/class-pro-pass.php:85 includes/class-pro-pass.php:85
+msgid "GetResponse"
+msgstr ""
+
+#: .patch-backups/keylion-addons-20261222-082324/includes/class-pro-pass.php:86 includes/class-pro-pass.php:86
+msgid "Add popup form submissions to GetResponse campaigns with custom field mapping."
+msgstr ""
+
+#. translators: %s: comma separated list of add-on names
+#: .patch-backups/keylion-addons-20261222-082324/includes/class-pro-pass.php:136 includes/class-pro-pass.php:136
+msgid "These add-ons are installed but your licence does not cover them, so their settings are locked: %s. Popups that already use them keep working and nothing is lost."
+msgstr ""
+
+#: .patch-backups/keylion-addons-20261222-082324/includes/class-pro-pass.php:137 includes/class-pro-pass.php:137
+msgid "Check your licence"
+msgstr ""
+
+#: .patch-backups/keylion-addons-20261222-082324/includes/class-pro-pass.php:308 includes/class-pro-pass.php:311
+msgid "All Access"
+msgstr ""
+
+#: .patch-backups/keylion-addons-20261222-082324/includes/class-pro-pass.php:433 includes/class-pro-pass.php:439
+msgid "Not installed"
+msgstr ""
+
+#: .patch-backups/keylion-addons-20261222-082324/includes/class-pro-pass.php:436 includes/class-pro-edd.php:280 includes/class-pro-pass.php:442 templates/license-edd.php:18 templates/ab/table.php:106 templates/ab/toolbar.php:8
+msgid "Active"
+msgstr ""
+
+#: .patch-backups/keylion-addons-20261222-082324/includes/class-pro-pass.php:439 includes/class-pro-edd.php:281 includes/class-pro-pass.php:445 templates/license-edd.php:21
+msgid "Expired"
+msgstr ""
+
+#: .patch-backups/keylion-addons-20261222-082324/includes/class-pro-pass.php:442 includes/class-pro-pass.php:448
+msgid "Not in your licence"
+msgstr ""
+
+#: .patch-backups/keylion-provider-20261222-081317/templates/license-page.php:6 includes/class-pro-admin.php:21 includes/class-pro-admin.php:29 includes/class-pro-edd-updater.php:60 templates/license-edd.php:30 templates/license-page.php:6
+msgid "License"
 msgstr ""
 
 #: assets/js/stats.js:31 assets/js/stats.js:45
@@ -241,7 +290,7 @@ msgstr ""
 msgid "Empty ignores the conditions below."
 msgstr ""
 
-#: assets/js/zappoppop-pro-i18n-catalog.js:57 includes/class-pro-module-html-strings.php:64
+#: assets/js/zappoppop-pro-i18n-catalog.js:57
 msgid "Enable Double Opt-In"
 msgstr ""
 
@@ -377,7 +426,7 @@ msgstr ""
 msgid "Popup Targeting"
 msgstr ""
 
-#: assets/js/zappoppop-pro-i18n-catalog.js:91 includes/class-pro-module-html-strings.php:99
+#: assets/js/zappoppop-pro-i18n-catalog.js:91
 msgid "Popup position"
 msgstr ""
 
@@ -433,7 +482,7 @@ msgstr ""
 msgid "Selected products"
 msgstr ""
 
-#: assets/js/zappoppop-pro-i18n-catalog.js:105 includes/class-pro-module-html-strings.php:110
+#: assets/js/zappoppop-pro-i18n-catalog.js:105
 msgid "Send Welcome Email"
 msgstr ""
 
@@ -481,7 +530,7 @@ msgstr ""
 msgid "Specific pages"
 msgstr ""
 
-#: assets/js/zappoppop-pro-i18n-catalog.js:117 includes/class-pro-module-html-strings.php:118
+#: assets/js/zappoppop-pro-i18n-catalog.js:117
 msgid "Start delay"
 msgstr ""
 
@@ -501,7 +550,7 @@ msgstr ""
 msgid "Target Properties"
 msgstr ""
 
-#: assets/js/zappoppop-pro-i18n-catalog.js:122 includes/class-pro-module-html-strings.php:127
+#: assets/js/zappoppop-pro-i18n-catalog.js:122
 msgid "Thank you. We have already got your request."
 msgstr ""
 
@@ -667,10 +716,6 @@ msgstr[1] ""
 msgid "Please select a rating."
 msgstr ""
 
-#: includes/class-pro-admin.php:21 includes/class-pro-admin.php:29 includes/class-pro-edd-updater.php:60 templates/license-edd.php:30 templates/license-page.php:6
-msgid "License"
-msgstr ""
-
 #: includes/class-pro-admin.php:34 includes/class-pro-admin.php:59 includes/ab/class-pro-ab.php:55 includes/stats/class-pro-stats.php:60
 msgid "You do not have sufficient permissions to access this page."
 msgstr ""
@@ -739,14 +784,6 @@ msgstr ""
 msgid "Lifetime"
 msgstr ""
 
-#: includes/class-pro-edd.php:280 includes/class-pro-pass.php:424 templates/license-edd.php:18 templates/ab/table.php:106 templates/ab/toolbar.php:8
-msgid "Active"
-msgstr ""
-
-#: includes/class-pro-edd.php:281 includes/class-pro-pass.php:427 templates/license-edd.php:21
-msgid "Expired"
-msgstr ""
-
 #: includes/class-pro-edd.php:282 includes/class-pro-edd.php:289 templates/license-edd.php:15
 msgid "Not activated"
 msgstr ""
@@ -800,473 +837,8 @@ msgstr ""
 msgid "Needs an active ZapPopPop Pro licence. Your saved choice is kept."
 msgstr ""
 
-#: includes/class-pro-module-html-strings.php:24
-msgid "#c2185b"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:25
-msgid "+ Add"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:26
-msgid "6px"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:27
-msgid "<canvas id=\"c\"></canvas><script>...</script>"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:28
-msgid "A tab pinned to the screen edge. Visitors click it to open this popup, even after they closed it."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:29
-msgid "ANIMATION"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:30
-msgid "Add a personal data key field"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:31
-msgid "All Visitors"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:32
-msgid "Animation (HTML / JS)"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:33
-msgid "Animation on successful form submit"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:34
-msgid "Antibot protection"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:35
-msgid "Appearance"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:36
-msgid "Applies to the canvas currently selected in Canvas Settings."
-msgstr ""
-
-#. translators: maximum number of chart series.
-#: includes/class-pro-module-html-strings.php:37 templates/stats/chart.php:47
-msgid "Apply"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:38
-msgid "Back Entrances"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:39
-msgid "Back Exits"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:40
-msgid "Background Opacity (picture / animation)"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:41
-msgid "Background Overlay Opacity"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:42
-msgid "Background Type"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:43
-msgid "Bottom"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:44
-msgid "Bounce"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:45
-msgid "Bouncing Entrances"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:46
-msgid "Bouncing Exits"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:47
-msgid "Burst + Fireworks"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:48 templates/ab/modal-create.php:37
-msgid "Cancel"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:49
-msgid "Check IP-address"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:50
-msgid "Check form data"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:51
-msgid "Confetti Burst (built-in)"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:52
-msgid "Confetti Cannons (needs Canvas Confetti library)"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:53
-msgid "Confetti Rain (built-in)"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:54
-msgid "Configure appearance entrance and disappearance exit animations for this canvas."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:55
-msgid "Control what is stored with each submission, protect the form against repeated submissions and tune the page behaviour while the popup is visible."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:56
-msgid "Custom Background"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:57
-msgid "Default (confetti + enabled libraries)"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:58
-msgid "Disable page scrollbar"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:59
-msgid "Disappearance"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:60
-msgid "Distance kept between the popup and each screen edge. 0 sticks the popup to the edge; a higher value moves it away. On screens smaller than the popup it scales down to fit."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:61
-msgid "Duration"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:62
-msgid "Email Subject"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:63
-msgid "Empty = the visitor email"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:65
-msgid "Enable Overlay"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:66
-msgid "Enable Sticky Side Tab"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:67
-msgid "Enable protection against repeated submissions"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:68
-msgid "Error message"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:69
-msgid "Every submission stays \"pending\" until the visitor clicks the confirmation link. Notifications set to \"After double opt-in confirmation\" are sent at that moment."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:70
-msgid "Fade"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:71
-msgid "Fading Entrances"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:72
-msgid "Fading Exits"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:73
-msgid "Feedback / Offer"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:74
-msgid "Fields that hold the personal data key, usually the email field. WordPress uses them to find, export and erase a person's submissions (Tools > Export / Erase Personal Data)."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:75
-msgid "Fireworks (needs Canvas Fireworks library)"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:76
-msgid "From"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:77
-msgid "Guests Only"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:78
-msgid "HTML / CSS / JS"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:79
-msgid "If set, the visitor is redirected here after confirming (instead of the message)."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:80 templates/builder/elements/elem-19-imageselect.php:12
-msgid "Image URL"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:81
-msgid "Left"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:82
-msgid "Left Edge"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:83
-msgid "Library-based effects require enabling the matching library under ZapPopPop → Settings → Libraries."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:84
-msgid "Locks the page scrollbar while this popup is visible."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:85
-msgid "Logged-In Users Only"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:86
-msgid "Media"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:87
-msgid "Message"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:88
-msgid "Name"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:89
-msgid "None"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:90
-msgid "Overlay Color"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:91
-msgid "Page"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:92
-msgid "Personal data key fields"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:93
-msgid "Picture (JPEG / PNG)"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:94
-msgid "Pin a tab to the screen edge"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:95
-msgid "Play"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:96
-msgid "Play Canvas Animation"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:97
-msgid "Play disappearance animation when the canvas closes"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:98
-msgid "Play disappearance on close"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:100
-msgid "Recipient"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:101
-msgid "Repeated submission delay"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:102
-msgid "Right"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:103
-msgid "Right Edge"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:104
-msgid "Runs in a sandboxed frame behind the popup. Scripts require the unfiltered_html capability (administrators on single-site installs)."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:105
-msgid "Save IP-address"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:106
-msgid "Save User-Agent"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:107
-msgid "Screen Edge"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:108
-msgid "Screen edge padding"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:109
-msgid "Send Technical Info by email"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:111
-msgid "Show Technical Info on log record details"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:112
-msgid "Show the overlay behind the popup"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:113
-msgid "Slide"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:114
-msgid "Slide-in Animation"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:115
-msgid "Sliding Entrances"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:116
-msgid "Sliding Exits"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:117
-msgid "Star Burst (built-in)"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:119
-msgid "Stick to edge (set all padding to 0)"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:120
-msgid "Subject"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:121
-msgid "Tab Background"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:122
-msgid "Tab Corner Radius"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:123
-msgid "Tab Label"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:124
-msgid "Technical info"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:125
-msgid "Technical info is the IP-address and the User-Agent. The email option adds it to the {{form-data}} merge tag."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:126
-msgid "Thank you for subscribing!"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:128
-msgid "Thank-you URL"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:129
-msgid "Thank-you message"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:130
-msgid "The popup is only shown to the chosen visitors. Popups opened by a button or an onload shortcode ignore this rule."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:131
-msgid "The same data (and / or the same IP-address) is refused during the delay and the visitor sees the error message."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:132
-msgid "Top"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:133
-msgid "Use the tag button to insert the subscriber's values, for example {{email}} or {{field-name}} (the older {email} form still works). Sent to the visitor's email after a successful submit; with Double Opt-In, once the link is confirmed."
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:134
-msgid "Visitor Authentication"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:135
-msgid "Welcome! Here is your reward"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:136
-msgid "Zooming Entrances"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:137
-msgid "Zooming Exits"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:138
-msgid "e.g. Winter Snow"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:139
-msgid "email"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:140 templates/builder/elements/elem-29-countdown.php:13
-msgid "https://"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:141
-msgid "https://.../image.jpg"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:142
-msgid "ms"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:143
-msgid "name"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:144
-msgid "px"
-msgstr ""
-
-#: includes/class-pro-module-html-strings.php:145
-msgid "seconds"
+#: includes/class-pro-keylion-pass.php:154
+msgid "Your licence could not get this add-on. Check ZapPopPop > License and try again."
 msgstr ""
 
 #: includes/class-pro-module-strings.php:28
@@ -1357,43 +929,6 @@ msgstr ""
 msgid "Show popups by cart contents and fill live cart values into popup text."
 msgstr ""
 
-#: includes/class-pro-pass.php:78
-msgid "Mailchimp"
-msgstr ""
-
-#: includes/class-pro-pass.php:79
-msgid "Subscribe popup form submissions to Mailchimp audiences with merge fields, groups, tags and double opt-in."
-msgstr ""
-
-#: includes/class-pro-pass.php:84
-msgid "GetResponse"
-msgstr ""
-
-#: includes/class-pro-pass.php:85
-msgid "Add popup form submissions to GetResponse campaigns with custom field mapping."
-msgstr ""
-
-#. translators: %s: comma separated list of add-on names
-#: includes/class-pro-pass.php:135
-msgid "These add-ons are installed but your licence does not cover them, so their settings are locked: %s. Popups that already use them keep working and nothing is lost."
-msgstr ""
-
-#: includes/class-pro-pass.php:136
-msgid "Check your licence"
-msgstr ""
-
-#: includes/class-pro-pass.php:306
-msgid "All Access"
-msgstr ""
-
-#: includes/class-pro-pass.php:421
-msgid "Not installed"
-msgstr ""
-
-#: includes/class-pro-pass.php:430
-msgid "Not in your licence"
-msgstr ""
-
 #. translators: 1: plugin name, 2: minimum version number
 #: includes/class-pro-plugin.php:125
 msgid "Outdated %1$s: minimum required %2$s"
@@ -1452,11 +987,11 @@ msgstr ""
 msgid "This popup needs a module that is not installed."
 msgstr ""
 
-#: includes/ab/class-ajax-campaigns.php:22 includes/ai/class-pro-ai.php:204 includes/stats/class-admin-stats.php:126
+#: includes/ab/class-ajax-campaigns.php:22 includes/ai/class-pro-ai.php:208 includes/stats/class-admin-stats.php:126
 msgid "Unauthorized action."
 msgstr ""
 
-#: includes/ab/class-ajax-campaigns.php:26 includes/ai/class-pro-ai.php:205 includes/library/class-pro-library-client.php:369 includes/stats/class-admin-stats.php:130
+#: includes/ab/class-ajax-campaigns.php:26 includes/ai/class-pro-ai.php:209 includes/library/class-pro-library-client.php:369 includes/stats/class-admin-stats.php:130
 msgid "Security check failed. Please refresh the page."
 msgstr ""
 
@@ -1532,180 +1067,184 @@ msgstr ""
 msgid "A/B Experiments"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:45 includes/ai/class-pro-ai.php:68 includes/ai/class-pro-ai.php:214
+#: includes/ai/class-pro-ai.php:49 includes/ai/class-pro-ai.php:72 includes/ai/class-pro-ai.php:218
 msgid "Describe the popup you want first."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:46 includes/ai/class-pro-ai.php:69
+#: includes/ai/class-pro-ai.php:50 includes/ai/class-pro-ai.php:73
 msgid "Designing your popup... this can take up to a minute."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:47 includes/ai/class-pro-ai.php:70
+#: includes/ai/class-pro-ai.php:51 includes/ai/class-pro-ai.php:74
 msgid "Draft popup created."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:48 includes/ai/class-pro-ai.php:72
+#: includes/ai/class-pro-ai.php:52 includes/ai/class-pro-ai.php:76
 msgid "Left for you to check"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:49 includes/ai/class-pro-ai.php:73
+#: includes/ai/class-pro-ai.php:53 includes/ai/class-pro-ai.php:77
 msgid "Something went wrong. Please try again."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:50 includes/ai/class-pro-ai.php:74
+#: includes/ai/class-pro-ai.php:54 includes/ai/class-pro-ai.php:78
 msgid "Popup preview"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:51 includes/ai/class-pro-ai.php:75 includes/ai/class-pro-ai.php:227
+#: includes/ai/class-pro-ai.php:55 includes/ai/class-pro-ai.php:79 includes/ai/class-pro-ai.php:231
 msgid "Describe what to change first."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:52 includes/ai/class-pro-ai.php:76
+#: includes/ai/class-pro-ai.php:56 includes/ai/class-pro-ai.php:80
 msgid "Generate a popup first."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:53
+#: includes/ai/class-pro-ai.php:57
+msgid "Open the new popup in the builder?"
+msgstr ""
+
+#: includes/ai/class-pro-ai.php:57
 msgid "Open the new popup in the builder? Unsaved changes on this canvas will be lost."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:54 includes/ai/class-pro-ai.php:77
+#: includes/ai/class-pro-ai.php:58 includes/ai/class-pro-ai.php:81
 msgid "Remove this change"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:71 includes/ai/class-pro-ai.php:168
+#: includes/ai/class-pro-ai.php:75 includes/ai/class-pro-ai.php:172
 msgid "Open in builder"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:87 includes/ai/class-pro-ai.php:133
+#: includes/ai/class-pro-ai.php:91 includes/ai/class-pro-ai.php:137
 msgid "Generate with AI"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:87 includes/ai/class-pro-ai.php:133
+#: includes/ai/class-pro-ai.php:91 includes/ai/class-pro-ai.php:137
 msgid "PRO"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:89
+#: includes/ai/class-pro-ai.php:93
 msgid "Generate with AI is part of ZapPopPop Pro. Activate your licence to turn a plain-language brief into a draft popup using your own AI key."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:90
+#: includes/ai/class-pro-ai.php:94
 msgid "Open licence page"
 msgstr ""
 
 #. translators: %s: URL of the AI & MCP settings page
-#: includes/ai/class-pro-ai.php:92
+#: includes/ai/class-pro-ai.php:96
 msgid "Describe the popup in your own words. It uses the AI platform and key saved on the <a href=\"%s\">AI & MCP page</a>, creates an inactive draft, and checks the layout for overlaps before saving. Usage is billed to your own AI account."
 msgstr ""
 
 #. translators: %s: URL of the AI & MCP settings page
-#: includes/ai/class-pro-ai.php:93 includes/ai/class-pro-ai.php:139
+#: includes/ai/class-pro-ai.php:97 includes/ai/class-pro-ai.php:143
 msgid "Example: A 300x600 sneaker drop popup with a countdown, one email field and a neon green button on a black background."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:95 includes/ai/class-pro-ai.php:141
+#: includes/ai/class-pro-ai.php:99 includes/ai/class-pro-ai.php:145
 msgid "Size"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:97 includes/ai/class-pro-ai.php:143
+#: includes/ai/class-pro-ai.php:101 includes/ai/class-pro-ai.php:147
 msgid "Let the AI choose"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:103 includes/ai/class-pro-ai.php:149
+#: includes/ai/class-pro-ai.php:107 includes/ai/class-pro-ai.php:153
 msgid "Generate draft popup"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:107 includes/ai/class-pro-ai.php:153
+#: includes/ai/class-pro-ai.php:111 includes/ai/class-pro-ai.php:157
 msgid "Want changes?"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:108 includes/ai/class-pro-ai.php:154
+#: includes/ai/class-pro-ai.php:112 includes/ai/class-pro-ai.php:158
 msgid "Changes so far"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:109 includes/ai/class-pro-ai.php:155
+#: includes/ai/class-pro-ai.php:113 includes/ai/class-pro-ai.php:159
 msgid "Removed changes will be undone the next time you click Apply changes."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:110 includes/ai/class-pro-ai.php:156
+#: includes/ai/class-pro-ai.php:114 includes/ai/class-pro-ai.php:160
 msgid "Example: make the button bigger and use a darker background."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:112 includes/ai/class-pro-ai.php:158
+#: includes/ai/class-pro-ai.php:116 includes/ai/class-pro-ai.php:162
 msgid "Apply changes"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:113 includes/ai/class-pro-ai.php:159
+#: includes/ai/class-pro-ai.php:117 includes/ai/class-pro-ai.php:163
 msgid "Try another design"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:115 includes/ai/class-pro-ai.php:161
+#: includes/ai/class-pro-ai.php:119 includes/ai/class-pro-ai.php:165
 msgid "Each result is saved as its own inactive draft, so earlier versions stay in your popups list."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:134 includes/ai/class-pro-ai.php:167 includes/library/class-pro-library-client.php:357 templates/ab/modal-create.php:13
+#: includes/ai/class-pro-ai.php:138 includes/ai/class-pro-ai.php:171 includes/library/class-pro-library-client.php:357 templates/ab/modal-create.php:13
 msgid "Close"
 msgstr ""
 
 #. translators: %s: URL of the AI & MCP settings page
-#: includes/ai/class-pro-ai.php:137
+#: includes/ai/class-pro-ai.php:141
 msgid "Describe the popup in your own words. It uses the AI platform and key saved on the <a href=\"%s\" target=\"_blank\" rel=\"noopener\">AI & MCP page</a>, creates an inactive draft, and checks the layout for overlaps before saving. Usage is billed to your own AI account."
 msgstr ""
 
 #. translators: %s: URL of the AI & MCP settings page
-#: includes/ai/class-pro-ai.php:138
+#: includes/ai/class-pro-ai.php:142
 msgid "Describe your popup"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:166
+#: includes/ai/class-pro-ai.php:170
 msgid "AI requests you made in the last hour. Change the limit on the AI & MCP page."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:166
+#: includes/ai/class-pro-ai.php:170
 msgid "Requests this hour:"
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:206
+#: includes/ai/class-pro-ai.php:210
 msgid "A ZapPopPop Pro licence is required."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:207
+#: includes/ai/class-pro-ai.php:211
 msgid "AI access is switched off on the AI & MCP page."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:219
+#: includes/ai/class-pro-ai.php:223
 msgid "The earlier design is missing. Generate a popup first."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:265
+#: includes/ai/class-pro-ai.php:269
 msgid "The AI reply was not a usable popup design."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:305
+#: includes/ai/class-pro-ai.php:309
 msgid "Hourly AI request limit reached. Raise it on the AI & MCP page or try later."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:332
+#: includes/ai/class-pro-ai.php:336
 msgid "Could not reach the AI service."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:336
+#: includes/ai/class-pro-ai.php:340
 msgid "The AI service rejected the API key."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:337
+#: includes/ai/class-pro-ai.php:341
 msgid "The AI service is rate limiting this key or the account is out of credit."
 msgstr ""
 
 #. translators: 1: HTTP status code
-#: includes/ai/class-pro-ai.php:344
+#: includes/ai/class-pro-ai.php:348
 msgid "The AI service returned an error (%1$d)."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:372
+#: includes/ai/class-pro-ai.php:376
 msgid "The reply hit the token limit. Raise \"Maximum tokens per popup\" on the AI & MCP page."
 msgstr ""
 
-#: includes/ai/class-pro-ai.php:373
+#: includes/ai/class-pro-ai.php:377
 msgid "The AI service returned an empty reply."
 msgstr ""
 
@@ -2287,6 +1826,10 @@ msgstr ""
 msgid "inactive"
 msgstr ""
 
+#: templates/ab/modal-create.php:37
+msgid "Cancel"
+msgstr ""
+
 #: templates/ab/modal-create.php:38
 msgid "Launch Campaign"
 msgstr ""
@@ -2542,6 +2085,10 @@ msgstr ""
 msgid "Label"
 msgstr ""
 
+#: templates/builder/elements/elem-19-imageselect.php:12
+msgid "Image URL"
+msgstr ""
+
 #: templates/builder/elements/elem-19-imageselect.php:205 templates/builder/elements/elem-20-tile.php:11
 msgid "GRID COLUMNS"
 msgstr ""
@@ -2782,6 +2329,10 @@ msgstr ""
 msgid "REDIRECT URL"
 msgstr ""
 
+#: templates/builder/elements/elem-29-countdown.php:13
+msgid "https://"
+msgstr ""
+
 #: templates/builder/elements/elem-29-countdown.php:14
 msgid "MESSAGE WHEN ENDED"
 msgstr ""
@@ -2814,6 +2365,11 @@ msgstr ""
 #. translators: maximum number of chart series.
 #: templates/stats/chart.php:46
 msgid "Max %d series"
+msgstr ""
+
+#. translators: maximum number of chart series.
+#: templates/stats/chart.php:47
+msgid "Apply"
 msgstr ""
 
 #: templates/stats/data.php:62
@@ -2913,6 +2469,6 @@ msgid "Delete label"
 msgstr ""
 
 #. translators: 1: total popups, 2: current page, 3: total pages.
-#: templates/stats/table-top-campaigns.php:121
+#: templates/stats/table-top-campaigns.php:141
 msgid "%1$d popups - page %2$d of %3$d"
 msgstr ""

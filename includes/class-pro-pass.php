@@ -182,6 +182,9 @@ class ZapPopPop_Pro_Pass {
 
     /** True when Pro is licensed and the key is active for this add-on (an expired licence stays unlocked, like Pro). */
     public static function is_unlocked($slug) {
+        if (ZapPopPop_Pro_License::is_keylion()) {
+            return ZapPopPop_Pro_KeyLion_Pass::covered($slug);
+        }
         $products = self::products();
         if (!isset($products[$slug]) || !ZapPopPop_Pro_EDD::is_unlocked()) {
             return false;
@@ -384,6 +387,9 @@ class ZapPopPop_Pro_Pass {
 
     /** Package info for an add-on that is not installed yet. Only while Pro itself is licensed and the store says the key covers it. */
     public static function installable($p) {
+        if (ZapPopPop_Pro_License::is_keylion()) {
+            return ZapPopPop_Pro_KeyLion_Pass::package($p);
+        }
         if (!ZapPopPop_Pro_EDD::is_configured() || !ZapPopPop_Pro_EDD::is_unlocked() || (int) $p['item_id'] < 1) {
             return null;
         }

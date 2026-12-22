@@ -3,7 +3,7 @@
  * Plugin Name: ZapPopPop Pro
  * Plugin URI: https://zappoppop.com/
  * Description: Pro add-on for ZapPopPop: extra builder elements, modules, templates, A/B Campaigns and Statistics.
- * Version: 1.0.19
+ * Version: 1.0.20
  * Requires at least: 5.8
  * Requires PHP: 7.4
  * Author: ZapPopPop
@@ -21,7 +21,7 @@ if (defined('ZAPPOPPOP_PRO_VERSION')) {
     return;
 }
 
-define('ZAPPOPPOP_PRO_VERSION', '1.0.19');
+define('ZAPPOPPOP_PRO_VERSION', '1.0.20');
 define('ZAPPOPPOP_PRO_FILE', __FILE__);
 define('ZAPPOPPOP_PRO_PATH', plugin_dir_path(__FILE__));
 define('ZAPPOPPOP_PRO_URL', plugin_dir_url(__FILE__));
@@ -85,16 +85,27 @@ foreach (array(
     }
 }
 unset($zappoppop_pro_const, $zappoppop_pro_id);
+/* KeyLion licensing: fill in all three to use KeyLion instead of EDD. */
+define('ZAPPOPPOP_PRO_KEYLION_URL', 'https://1hotdesigns.com');        // WooCommerce store running KeyLion (https).
+define('ZAPPOPPOP_PRO_KEYLION_PRODUCT_ID', 955);  // ZapPopPop Pro product ID in that store.
+define('ZAPPOPPOP_PRO_KEYLION_PUBLIC_KEY', 'GD8wchrIriI7eMdfHUATWQuSbT9k6a8VAkaZLxBr1Io='); // From KeyLion > Settings.
 require_once ZAPPOPPOP_PRO_PATH . 'includes/class-pro-edd-updater.php';
 require_once ZAPPOPPOP_PRO_PATH . 'includes/class-pro-edd.php';
 require_once ZAPPOPPOP_PRO_PATH . 'includes/class-pro-pass.php';
 require_once ZAPPOPPOP_PRO_PATH . 'includes/class-pro-multisite.php';
 require_once ZAPPOPPOP_PRO_PATH . 'includes/class-pro-uninstall.php';
 require_once ZAPPOPPOP_PRO_PATH . 'includes/class-pro-license.php';
+require_once ZAPPOPPOP_PRO_PATH . 'includes/class-pro-keylion.php';
+require_once ZAPPOPPOP_PRO_PATH . 'includes/class-pro-keylion-pass.php';
 require_once ZAPPOPPOP_PRO_PATH . 'includes/class-pro-admin.php';
 require_once ZAPPOPPOP_PRO_PATH . 'includes/class-pro-plugin.php';
 
-ZapPopPop_Pro_EDD::init();
-ZapPopPop_Pro_Pass::hooks();
+if (ZapPopPop_Pro_License::is_keylion()) {
+    ZapPopPop_Pro_KeyLion::init();
+    ZapPopPop_Pro_KeyLion_Pass::hooks();
+} else {
+    ZapPopPop_Pro_EDD::init();
+    ZapPopPop_Pro_Pass::hooks();
+}
 
 ZapPopPop_Pro_Plugin::boot();
